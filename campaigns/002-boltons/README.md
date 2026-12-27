@@ -17,7 +17,7 @@ when it names the tool and shows what was asked.
   Boltons' issues and pull requests hold no report of it.
 - **Three defects found again.** Each one has a pull request waiting in boltons' repository.
 - **One observation**, on a sentence of the documentation of `Stats.trim_relative()`.
-- **No report is sent yet.** The author of this repository decides whether finding 1 goes to boltons, and sends it.
+- **No report is sent.** A campaign documents and learns; the finding stays in this record.
 
 ## What was run
 
@@ -95,9 +95,8 @@ The template of boltons' pull requests says: "AI-assisted PRs are welcome here, 
 and show what you asked it." It also asks each contributor to say, in their own words, how they came to the library.
 
 Boltons receives many reports: about 100 issues opened from October to December 2026 are open, most of them defects.
-Three of our four findings were already there. So we would send one report at most, finding 1, as an issue of a few
-lines with its program, naming Claude and Testoor. The author decides, and writes the part that only he can write.
-Finding 1 is counted as **found, not confirmed**.
+Three of our four findings were already there. This campaign sends no report: it documents and learns, as the rules of
+this repository say. Finding 1 is counted as **found**.
 
 ## What Testoor learned
 

@@ -10,7 +10,7 @@ found, what the library's maintainers know or answered, and what Testoor learned
 
 | | Library | Version | Language | Result |
 |---|---|---|---|---|
-| [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, kept in this record |
+| [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, one found again |
 | [002](campaigns/002-boltons/README.md) | boltons | commit d31d821 | Python | one defect found, three found again |
 
 ## How a campaign is run
@@ -38,9 +38,11 @@ not look. An AI agent does the study, Testoor judges every run, and a person con
 
 1. A finding is reported only when a program of a few lines reproduces it, and the library's own documentation says
    otherwise.
-2. The author approves each report before it is sent, and sends it in the way the library's maintainers ask for.
+2. A campaign documents and learns. Its findings stay in this record, and no report goes to a library's maintainers
+   (the author's decision of 27 December 2026).
 3. A security problem goes to the maintainers in private, and is published here once it is repaired.
-4. A defect counts as found when the library's maintainers confirm it.
+4. A finding is written as **found**: reproduced by its program, and absent from the library's issues on the day of the
+   study. It is written as confirmed only when the library's maintainers say so.
 
 ## What Testoor learns
 

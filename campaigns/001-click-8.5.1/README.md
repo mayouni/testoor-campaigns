@@ -17,7 +17,7 @@ most used Python libraries, and its tests are careful: this is a hard library to
 - **One defect found again.** A write opened with `atomic=True` that fails half-way still replaces the file. Click's
   maintainers know it and keep it as it is.
 - **One observation.** "Did you mean" names hidden commands and hidden options.
-- **No report is sent to click.** Its maintainers refuse reports prepared with AI tools, and we respect that.
+- **No report is sent.** A campaign documents and learns, and click's maintainers refuse reports prepared with AI tools.
 
 ## What was run
 
@@ -109,9 +109,8 @@ Pallets publishes a policy on contributions made with AI tools (`palletsprojects
 contribution that looks generated is closed, and its author may be blocked. Twenty issues of click have a title that begins
 "[rejected AI]", among them finding 2.
 
-This campaign was made by an AI agent with Testoor, so **we send no report to click**. Finding 1 stays in this record,
-with its program. Rule 4 of this repository counts a defect when the maintainers confirm it: finding 1 is reproduced and
-unreported, and it is counted as **found, not confirmed**.
+This campaign was made by an AI agent with Testoor, and a campaign sends no report. Finding 1 stays in this record,
+with its program, and is counted as **found**.
 
 ## What Testoor learned
 
