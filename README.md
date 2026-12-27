@@ -12,6 +12,7 @@ found, what the library's maintainers know or answered, and what Testoor learned
 |---|---|---|---|---|
 | [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, one found again |
 | [002](campaigns/002-boltons/README.md) | boltons | commit d31d821 | Python | one defect found, three found again |
+| [003](campaigns/003-textwrap/README.md) | textwrap | commit 07fdbbb | Rust | one defect found, four found again |
 
 ## How a campaign is run
 
@@ -29,7 +30,8 @@ not look. An AI agent does the study, Testoor judges every run, and a person con
    `python -m pytest_testoor mutate`; campaigns 001 and 002 used its first form, `tools/planted.py`.
 5. **Study those places against the library's own documentation.** For each one the agent writes a short program that
    shows what the library does, and compares it with what the documentation says. Where a class has a simpler
-   equivalent, a program compares the two over many short random series of steps.
+   equivalent, a program compares the two over many short random series of steps. Where the documentation states a rule,
+   a program checks it over many random inputs and options.
 6. **Search the library's issues and pull requests** for each finding, open and closed, in their titles and their
    texts, and read its newest code.
 7. **Write each finding** as a program of a few lines, with what was expected, what happened, and the sentence of the

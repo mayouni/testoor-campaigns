@@ -1,0 +1,22 @@
+KEPT        tests/indent.rs  1 stops: 6 kept  (0.05 s)
+KEPT        tests/version-numbers.rs  1 stops: 4 kept  (0.07 s)
+KEPT        textwrap::columns::tests  1 stops: 10 kept  (0.05 s)
+KEPT        textwrap::core::tests  1 stops: 6 kept  (0.06 s)
+KEPT        textwrap::fill::tests  1 stops: 18 kept  (0.04 s)
+KEPT        textwrap::indentation::tests  1 stops: 13 kept  (0.05 s)
+KEPT        textwrap::line_ending::tests  1 stops: 3 kept  (0.04 s)
+KEPT        textwrap::options::tests  1 stops: 1 kept  (0.04 s)
+KEPT        textwrap::refill::tests  1 stops: 20 kept  (0.05 s)
+KEPT        textwrap::word_separators::tests  1 stops: 29 kept  (0.04 s)
+KEPT        textwrap::word_splitters::tests  1 stops: 6 kept  (0.04 s)
+KEPT        textwrap::wrap::tests  1 stops: 49 kept  (0.05 s)
+KEPT        textwrap::wrap_algorithms::optimal_fit::tests  1 stops: 3 kept  (0.04 s)
+KEPT        textwrap::wrap_algorithms::tests  1 stops: 1 kept  (0.03 s)
+owned 14 tours, run 14 (two figures, never summed)
+  claims: 169 kept, 0 diverged, 0 unreached, 0 unjudged
+  graph: 70 owned, 0 mentioned, 45 reached (three figures, never summed)
+  ladder: 45 exemplified, 0 observed, 25 named, of 70 owned
+  tours: 14 finished, 0 finished-timed, 0 not-started, 0 broke, 0 hung, 0 unreadable
+  wall: 0.67 s, by cargo-testoor
+  skipped by name: 0
+exit 0

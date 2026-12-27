@@ -61,3 +61,29 @@ repository, and this page then names the version that carries it.
   report joins a long line, and most of what a study finds is already there.
 - **Study the newest code, not the last release.** The release of boltons was two months behind its code, and that code
   had repaired dozens of defects.
+
+## Campaign 003: textwrap (27 December 2026, Testoor 3.7.2 with cargo-testoor)
+
+**What worked**
+
+- **The tool for Rust ran a known library with no change to it**: 14 tours, 169 claims, as cargo's own run gives.
+- **One build was enough to break every function.** The mark that the tool puts in each function can also stop it, so the
+  45 functions took 11 seconds, where the Python campaigns took minutes.
+- **Rules taken from the documentation, checked on random inputs, found the defect** and three of the four known ones. The
+  fourth, on line endings, came from reading the function `dedent`.
+
+**What Testoor does next**
+
+| | What the campaign showed | What Testoor will do |
+|---|---|---|
+| 11 | Breaking each function of a Rust program needed a private copy of cargo-testoor, with one more line in the mark. | Give `cargo testoor mutate`, on that line. |
+| 12 | cargo runs 61 examples of the documentation, and the tours leave them out. | Say so in the manifest's output, with their number. |
+| 13 | The rules and the random inputs were a program of 100 lines, outside Testoor's record: lesson 8 again, now in Rust. | Let a test in any language print a rule with its inputs, its seed and its smallest failing input. |
+
+**What the method learned**
+
+- **The list of functions that no test runs is one way of two.** It found the defects of campaigns 001 and 002. Here it was
+  almost empty, and the defect was in a function that many tests run.
+- **A test that runs a function does not try its combinations.** The defect needed three things at once: a line break, two
+  indents of different widths, and a full line. Random options met them 641 times in 300,000.
+- **Check a cause by changing it.** One line changed in a private copy made the rule hold, and turned a guess into a cause.

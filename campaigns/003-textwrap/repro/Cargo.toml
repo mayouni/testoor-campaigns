@@ -1,0 +1,11 @@
+# The short programs of campaign 003, on the released textwrap. From this folder: cargo run --example wide_line
+[package]
+name = "repro"
+version = "0.0.0"
+edition = "2021"
+publish = false
+
+[dependencies]
+textwrap = "=0.16.4"
+
+[workspace]

@@ -1,0 +1,367 @@
+{
+ "rule": "each function that a tour ran stops with an error at its first statement, one at a time, in one build",
+ "functions": 45,
+ "killed": 45,
+ "mutants": [
+  {
+   "id": "textwrap::core::skip_ansi_escape_sequence",
+   "file": "src/core.rs",
+   "line": 46,
+   "tours": 7,
+   "state": "killed",
+   "false_claims": 84
+  },
+  {
+   "id": "textwrap::core::ch_width",
+   "file": "src/core.rs",
+   "line": 89,
+   "tours": 7,
+   "state": "killed",
+   "false_claims": 90
+  },
+  {
+   "id": "textwrap::core::display_width",
+   "file": "src/core.rs",
+   "line": 104,
+   "tours": 7,
+   "state": "killed",
+   "false_claims": 80
+  },
+  {
+   "id": "textwrap::core::Word<'_>::deref@core::ops::Deref",
+   "file": "src/core.rs",
+   "line": 251,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 58
+  },
+  {
+   "id": "textwrap::core::Word<'a>::from",
+   "file": "src/core.rs",
+   "line": 257,
+   "tours": 6,
+   "state": "killed",
+   "false_claims": 74
+  },
+  {
+   "id": "textwrap::core::Word<'a>::break_apart",
+   "file": "src/core.rs",
+   "line": 271,
+   "tours": 3,
+   "state": "killed",
+   "false_claims": 12
+  },
+  {
+   "id": "textwrap::core::Word<'_>::width@Fragment",
+   "file": "src/core.rs",
+   "line": 327,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 51
+  },
+  {
+   "id": "textwrap::core::Word<'_>::whitespace_width@Fragment",
+   "file": "src/core.rs",
+   "line": 334,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 57
+  },
+  {
+   "id": "textwrap::core::Word<'_>::penalty_width@Fragment",
+   "file": "src/core.rs",
+   "line": 341,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 60
+  },
+  {
+   "id": "textwrap::core::break_words",
+   "file": "src/core.rs",
+   "line": 347,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 40
+  },
+  {
+   "id": "textwrap::word_splitters::WordSplitter::split_points",
+   "file": "src/word_splitters.rs",
+   "line": 117,
+   "tours": 6,
+   "state": "killed",
+   "false_claims": 58
+  },
+  {
+   "id": "textwrap::word_splitters::split_words",
+   "file": "src/word_splitters.rs",
+   "line": 164,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 53
+  },
+  {
+   "id": "textwrap::wrap_algorithms::WrapAlgorithm::wrap",
+   "file": "src/wrap_algorithms.rs",
+   "line": 151,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 56
+  },
+  {
+   "id": "textwrap::wrap_algorithms::wrap_first_fit",
+   "file": "src/wrap_algorithms.rs",
+   "line": 189,
+   "tours": 3,
+   "state": "killed",
+   "false_claims": 6
+  },
+  {
+   "id": "textwrap::wrap_algorithms::optimal_fit::Penalties::default@Default",
+   "file": "src/wrap_algorithms/optimal_fit.rs",
+   "line": 154,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 3
+  },
+  {
+   "id": "textwrap::wrap_algorithms::optimal_fit::LineNumbers::new",
+   "file": "src/wrap_algorithms/optimal_fit.rs",
+   "line": 166,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 46
+  },
+  {
+   "id": "textwrap::wrap_algorithms::optimal_fit::LineNumbers::get",
+   "file": "src/wrap_algorithms/optimal_fit.rs",
+   "line": 174,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 52
+  },
+  {
+   "id": "textwrap::wrap_algorithms::optimal_fit::wrap_optimal_fit",
+   "file": "src/wrap_algorithms/optimal_fit.rs",
+   "line": 197,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 51
+  },
+  {
+   "id": "textwrap::columns::wrap_columns",
+   "file": "src/columns.rs",
+   "line": 9,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 4
+  },
+  {
+   "id": "textwrap::columns::inner_width",
+   "file": "src/columns.rs",
+   "line": 117,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 9
+  },
+  {
+   "id": "textwrap::fill::fill",
+   "file": "src/fill.rs",
+   "line": 8,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 7
+  },
+  {
+   "id": "textwrap::fill::fill_slow_path",
+   "file": "src/fill.rs",
+   "line": 52,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 8
+  },
+  {
+   "id": "textwrap::fill::fill_inplace",
+   "file": "src/fill.rs",
+   "line": 71,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 4
+  },
+  {
+   "id": "textwrap::indentation::indent",
+   "file": "src/indentation.rs",
+   "line": 9,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 6
+  },
+  {
+   "id": "textwrap::indentation::dedent",
+   "file": "src/indentation.rs",
+   "line": 79,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 4
+  },
+  {
+   "id": "textwrap::line_ending::NonEmptyLines<'a>::next@Iterator",
+   "file": "src/line_ending.rs",
+   "line": 40,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 10
+  },
+  {
+   "id": "textwrap::options::Options<'a>::from@From<&'a_Options<'a>>",
+   "file": "src/options.rs",
+   "line": 38,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 28
+  },
+  {
+   "id": "textwrap::options::Options<'_>::from@From<usize>",
+   "file": "src/options.rs",
+   "line": 54,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 27
+  },
+  {
+   "id": "textwrap::options::Options<'a>::line_ending",
+   "file": "src/options.rs",
+   "line": 104,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 2
+  },
+  {
+   "id": "textwrap::options::Options<'a>::initial_indent",
+   "file": "src/options.rs",
+   "line": 133,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 6
+  },
+  {
+   "id": "textwrap::options::Options<'a>::subsequent_indent",
+   "file": "src/options.rs",
+   "line": 158,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 3
+  },
+  {
+   "id": "textwrap::options::Options<'a>::break_words",
+   "file": "src/options.rs",
+   "line": 194,
+   "tours": 3,
+   "state": "killed",
+   "false_claims": 12
+  },
+  {
+   "id": "textwrap::options::Options<'a>::word_separator",
+   "file": "src/options.rs",
+   "line": 224,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 3
+  },
+  {
+   "id": "textwrap::options::Options<'a>::wrap_algorithm",
+   "file": "src/options.rs",
+   "line": 236,
+   "tours": 2,
+   "state": "killed",
+   "false_claims": 2
+  },
+  {
+   "id": "textwrap::options::Options<'a>::word_splitter",
+   "file": "src/options.rs",
+   "line": 248,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 7
+  },
+  {
+   "id": "textwrap::options::Options<'a>::preserve_trailing_space",
+   "file": "src/options.rs",
+   "line": 286,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 3
+  },
+  {
+   "id": "textwrap::refill::unfill",
+   "file": "src/refill.rs",
+   "line": 8,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 8
+  },
+  {
+   "id": "textwrap::refill::refill",
+   "file": "src/refill.rs",
+   "line": 117,
+   "tours": 1,
+   "state": "killed",
+   "false_claims": 1
+  },
+  {
+   "id": "textwrap::word_separators::WordSeparator::find_words",
+   "file": "src/word_separators.rs",
+   "line": 202,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 49
+  },
+  {
+   "id": "textwrap::word_separators::find_words_ascii_space",
+   "file": "src/word_separators.rs",
+   "line": 213,
+   "tours": 3,
+   "state": "killed",
+   "false_claims": 13
+  },
+  {
+   "id": "textwrap::word_separators::strip_ansi_escape_sequences",
+   "file": "src/word_separators.rs",
+   "line": 242,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 44
+  },
+  {
+   "id": "textwrap::word_separators::find_words_unicode_break_properties",
+   "file": "src/word_separators.rs",
+   "line": 265,
+   "tours": 5,
+   "state": "killed",
+   "false_claims": 62
+  },
+  {
+   "id": "textwrap::wrap::wrap",
+   "file": "src/wrap.rs",
+   "line": 10,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 54
+  },
+  {
+   "id": "textwrap::wrap::wrap_single_line",
+   "file": "src/wrap.rs",
+   "line": 196,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 56
+  },
+  {
+   "id": "textwrap::wrap::wrap_single_line_slow_path",
+   "file": "src/wrap.rs",
+   "line": 217,
+   "tours": 4,
+   "state": "killed",
+   "false_claims": 50
+  }
+ ]
+}

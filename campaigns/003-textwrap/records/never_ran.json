@@ -1,0 +1,14 @@
+[
+ "textwrap::core::ch_width#cfg(not(feature=\"unicode-width\"))",
+ "textwrap::fuzzing::fill_slow_path",
+ "textwrap::fuzzing::wrap_single_line",
+ "textwrap::fuzzing::wrap_single_line_slow_path",
+ "textwrap::word_splitters::WordSplitter::eq@PartialEq<WordSplitter>",
+ "textwrap::wrap_algorithms::WrapAlgorithm::eq@PartialEq",
+ "textwrap::wrap_algorithms::WrapAlgorithm::default@Default",
+ "textwrap::wrap_algorithms::optimal_fit::OverflowError::fmt@core::fmt::Display",
+ "textwrap::options::Options<'a>::width",
+ "textwrap::termwidth::termwidth",
+ "textwrap::termwidth::Options<'a>::with_termwidth",
+ "textwrap::word_separators::WordSeparator::eq@PartialEq"
+]
