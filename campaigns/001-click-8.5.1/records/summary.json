@@ -1,0 +1,13 @@
+{
+ "library": "click",
+ "version": "8.5.1",
+ "day": "27 December 2026",
+ "testoor": "3.7.2",
+ "tours": 43,
+ "claims_kept": 2357,
+ "functions": 505,
+ "run_by_no_test": 80,
+ "broken_on_purpose": 371,
+ "noticed": 371,
+ "lessons": 6
+}
