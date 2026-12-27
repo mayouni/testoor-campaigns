@@ -102,7 +102,7 @@ repository, and this page then names the version that carries it.
 
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
-| 14 | A control character in a test's text goes as it is into the JSON record, and other programs cannot read the record. | Write it as JSON asks, `\u0001`. |
+| 14 | A control character in a test's text goes as it is into the JSON record, and other programs cannot read the record. | **Done** in Testoor 3.7.3 (27 December 2026), for control characters and for text that is not UTF-8. |
 | 15 | A `;` cannot be one of a rule's letters or options, since it separates the values. | Give it a written form. |
 | 16 | A tree, here a document, is made from a list of steps, and each campaign that needs one writes that again. | Show it in the guide, as a recipe. |
 
