@@ -1,0 +1,4707 @@
+{
+ "functions_reached": 671,
+ "tried": 671,
+ "noticed": 669,
+ "unnoticed": 2,
+ "not_planted": 0,
+ "seconds": 208,
+ "rows": [
+  {
+   "id": "boltons.fileutils.set_cloexec",
+   "file": "boltons/fileutils.py",
+   "line": 232,
+   "test_files": 2,
+   "result": "unnoticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__del__",
+   "file": "boltons/ioutils.py",
+   "line": 273,
+   "test_files": 2,
+   "result": "unnoticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedFunction.__call__",
+   "file": "boltons/cacheutils.py",
+   "line": 460,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedFunction.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 443,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedFunction.__repr__",
+   "file": "boltons/cacheutils.py",
+   "line": 470,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedMethod.__call__",
+   "file": "boltons/cacheutils.py",
+   "line": 512,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedMethod.__get__",
+   "file": "boltons/cacheutils.py",
+   "line": 503,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedMethod.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 482,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.CachedMethod.__repr__",
+   "file": "boltons/cacheutils.py",
+   "line": 526,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__delitem__",
+   "file": "boltons/cacheutils.py",
+   "line": 256,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__eq__",
+   "file": "boltons/cacheutils.py",
+   "line": 319,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__getitem__",
+   "file": "boltons/cacheutils.py",
+   "line": 235,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 117,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__ior__",
+   "file": "boltons/cacheutils.py",
+   "line": 315,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__repr__",
+   "file": "boltons/cacheutils.py",
+   "line": 323,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.__setitem__",
+   "file": "boltons/cacheutils.py",
+   "line": 220,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._get_flattened_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 158,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._get_link_and_move_to_front_of_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 168,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._init_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 143,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._remove_from_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 213,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._set_key_and_add_to_front_of_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 186,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI._set_key_and_evict_last_in_ll",
+   "file": "boltons/cacheutils.py",
+   "line": 195,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.clear",
+   "file": "boltons/cacheutils.py",
+   "line": 280,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.copy",
+   "file": "boltons/cacheutils.py",
+   "line": 285,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.get",
+   "file": "boltons/cacheutils.py",
+   "line": 249,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.pop",
+   "file": "boltons/cacheutils.py",
+   "line": 261,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.popitem",
+   "file": "boltons/cacheutils.py",
+   "line": 274,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.setdefault",
+   "file": "boltons/cacheutils.py",
+   "line": 291,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRI.update",
+   "file": "boltons/cacheutils.py",
+   "line": 300,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.LRU.__getitem__",
+   "file": "boltons/cacheutils.py",
+   "line": 364,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 826,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.__iter__",
+   "file": "boltons/cacheutils.py",
+   "line": 860,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.__len__",
+   "file": "boltons/cacheutils.py",
+   "line": 863,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap._clean",
+   "file": "boltons/cacheutils.py",
+   "line": 852,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.drop",
+   "file": "boltons/cacheutils.py",
+   "line": 846,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.get",
+   "file": "boltons/cacheutils.py",
+   "line": 831,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.MinIDMap.iteritems",
+   "file": "boltons/cacheutils.py",
+   "line": 866,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.__contains__",
+   "file": "boltons/cacheutils.py",
+   "line": 765,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.__getitem__",
+   "file": "boltons/cacheutils.py",
+   "line": 759,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 685,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.__len__",
+   "file": "boltons/cacheutils.py",
+   "line": 762,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.add",
+   "file": "boltons/cacheutils.py",
+   "line": 700,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.elements",
+   "file": "boltons/cacheutils.py",
+   "line": 718,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.get",
+   "file": "boltons/cacheutils.py",
+   "line": 790,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.get_common_count",
+   "file": "boltons/cacheutils.py",
+   "line": 736,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.get_commonality",
+   "file": "boltons/cacheutils.py",
+   "line": 749,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.get_uncommon_count",
+   "file": "boltons/cacheutils.py",
+   "line": 742,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.items",
+   "file": "boltons/cacheutils.py",
+   "line": 787,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.iteritems",
+   "file": "boltons/cacheutils.py",
+   "line": 782,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.iterkeys",
+   "file": "boltons/cacheutils.py",
+   "line": 768,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.itervalues",
+   "file": "boltons/cacheutils.py",
+   "line": 774,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.keys",
+   "file": "boltons/cacheutils.py",
+   "line": 771,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.most_common",
+   "file": "boltons/cacheutils.py",
+   "line": 725,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.threshold",
+   "file": "boltons/cacheutils.py",
+   "line": 697,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.update",
+   "file": "boltons/cacheutils.py",
+   "line": 797,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.ThresholdCounter.values",
+   "file": "boltons/cacheutils.py",
+   "line": 779,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils._HashedKey.__hash__",
+   "file": "boltons/cacheutils.py",
+   "line": 392,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils._HashedKey.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 388,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.cached",
+   "file": "boltons/cacheutils.py",
+   "line": 535,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.cachedmethod",
+   "file": "boltons/cacheutils.py",
+   "line": 573,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.cachedproperty.__get__",
+   "file": "boltons/cacheutils.py",
+   "line": 630,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.cachedproperty.__init__",
+   "file": "boltons/cacheutils.py",
+   "line": 625,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.cachedproperty.__repr__",
+   "file": "boltons/cacheutils.py",
+   "line": 636,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.cacheutils.make_cache_key",
+   "file": "boltons/cacheutils.py",
+   "line": 399,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.debugutils.trace_print_hook",
+   "file": "boltons/debugutils.py",
+   "line": 115,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.debugutils.wrap_trace",
+   "file": "boltons/debugutils.py",
+   "line": 141,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.__copy__",
+   "file": "boltons/dictutils.py",
+   "line": 1120,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.__hash__",
+   "file": "boltons/dictutils.py",
+   "line": 1106,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.__reduce_ex__",
+   "file": "boltons/dictutils.py",
+   "line": 1103,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.__repr__",
+   "file": "boltons/dictutils.py",
+   "line": 1099,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict._raise_frozen_typeerror",
+   "file": "boltons/dictutils.py",
+   "line": 1124,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.fromkeys",
+   "file": "boltons/dictutils.py",
+   "line": 1095,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.FrozenDict.updated",
+   "file": "boltons/dictutils.py",
+   "line": 1085,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__contains__",
+   "file": "boltons/dictutils.py",
+   "line": 1017,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__delitem__",
+   "file": "boltons/dictutils.py",
+   "line": 950,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__eq__",
+   "file": "boltons/dictutils.py",
+   "line": 1026,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__getitem__",
+   "file": "boltons/dictutils.py",
+   "line": 937,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__init__",
+   "file": "boltons/dictutils.py",
+   "line": 921,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__len__",
+   "file": "boltons/dictutils.py",
+   "line": 1023,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__repr__",
+   "file": "boltons/dictutils.py",
+   "line": 1029,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.__setitem__",
+   "file": "boltons/dictutils.py",
+   "line": 940,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.add",
+   "file": "boltons/dictutils.py",
+   "line": 978,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.get",
+   "file": "boltons/dictutils.py",
+   "line": 931,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.iteritems",
+   "file": "boltons/dictutils.py",
+   "line": 1009,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.remove",
+   "file": "boltons/dictutils.py",
+   "line": 987,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.replace",
+   "file": "boltons/dictutils.py",
+   "line": 995,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.ManyToMany.update",
+   "file": "boltons/dictutils.py",
+   "line": 956,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.__delitem__",
+   "file": "boltons/dictutils.py",
+   "line": 856,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.__init__",
+   "file": "boltons/dictutils.py",
+   "line": 793,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.__ior__",
+   "file": "boltons/dictutils.py",
+   "line": 897,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.__setitem__",
+   "file": "boltons/dictutils.py",
+   "line": 847,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.clear",
+   "file": "boltons/dictutils.py",
+   "line": 860,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.copy",
+   "file": "boltons/dictutils.py",
+   "line": 864,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.pop",
+   "file": "boltons/dictutils.py",
+   "line": 867,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.popitem",
+   "file": "boltons/dictutils.py",
+   "line": 875,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.setdefault",
+   "file": "boltons/dictutils.py",
+   "line": 880,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.unique",
+   "file": "boltons/dictutils.py",
+   "line": 828,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OneToOne.update",
+   "file": "boltons/dictutils.py",
+   "line": 885,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__delitem__",
+   "file": "boltons/dictutils.py",
+   "line": 346,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__eq__",
+   "file": "boltons/dictutils.py",
+   "line": 350,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__getitem__",
+   "file": "boltons/dictutils.py",
+   "line": 343,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__getstate__",
+   "file": "boltons/dictutils.py",
+   "line": 176,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__init__",
+   "file": "boltons/dictutils.py",
+   "line": 165,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__ior__",
+   "file": "boltons/dictutils.py",
+   "line": 382,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__iter__",
+   "file": "boltons/dictutils.py",
+   "line": 621,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__ne__",
+   "file": "boltons/dictutils.py",
+   "line": 379,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__new__",
+   "file": "boltons/dictutils.py",
+   "line": 160,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__reduce__",
+   "file": "boltons/dictutils.py",
+   "line": 183,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__repr__",
+   "file": "boltons/dictutils.py",
+   "line": 638,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__reversed__",
+   "file": "boltons/dictutils.py",
+   "line": 624,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__setitem__",
+   "file": "boltons/dictutils.py",
+   "line": 337,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.__setstate__",
+   "file": "boltons/dictutils.py",
+   "line": 179,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict._clear_ll",
+   "file": "boltons/dictutils.py",
+   "line": 191,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict._insert",
+   "file": "boltons/dictutils.py",
+   "line": 200,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict._remove",
+   "file": "boltons/dictutils.py",
+   "line": 436,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict._remove_all",
+   "file": "boltons/dictutils.py",
+   "line": 443,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.add",
+   "file": "boltons/dictutils.py",
+   "line": 208,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.addlist",
+   "file": "boltons/dictutils.py",
+   "line": 216,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.clear",
+   "file": "boltons/dictutils.py",
+   "line": 261,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.copy",
+   "file": "boltons/dictutils.py",
+   "line": 276,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.get",
+   "file": "boltons/dictutils.py",
+   "line": 239,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.getlist",
+   "file": "boltons/dictutils.py",
+   "line": 248,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.inverted",
+   "file": "boltons/dictutils.py",
+   "line": 576,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.items",
+   "file": "boltons/dictutils.py",
+   "line": 615,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.iteritems",
+   "file": "boltons/dictutils.py",
+   "line": 450,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.iterkeys",
+   "file": "boltons/dictutils.py",
+   "line": 465,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.itervalues",
+   "file": "boltons/dictutils.py",
+   "line": 487,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.keys",
+   "file": "boltons/dictutils.py",
+   "line": 603,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.pop",
+   "file": "boltons/dictutils.py",
+   "line": 386,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.popall",
+   "file": "boltons/dictutils.py",
+   "line": 398,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.poplast",
+   "file": "boltons/dictutils.py",
+   "line": 410,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.setdefault",
+   "file": "boltons/dictutils.py",
+   "line": 266,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.sorted",
+   "file": "boltons/dictutils.py",
+   "line": 509,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.sortedvalues",
+   "file": "boltons/dictutils.py",
+   "line": 534,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.todict",
+   "file": "boltons/dictutils.py",
+   "line": 496,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.update",
+   "file": "boltons/dictutils.py",
+   "line": 287,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.update_extend",
+   "file": "boltons/dictutils.py",
+   "line": 318,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.OrderedMultiDict.values",
+   "file": "boltons/dictutils.py",
+   "line": 609,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.dictutils.subdict",
+   "file": "boltons/dictutils.py",
+   "line": 1034,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ecoutils._args2cmd",
+   "file": "boltons/ecoutils.py",
+   "line": 417,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ecoutils._escape_shell_args",
+   "file": "boltons/ecoutils.py",
+   "line": 381,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ecoutils.get_profile",
+   "file": "boltons/ecoutils.py",
+   "line": 290,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ecoutils.get_python_info",
+   "file": "boltons/ecoutils.py",
+   "line": 261,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils.ExceptionCauseMixin.__new__",
+   "file": "boltons/excutils.py",
+   "line": 66,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils.ExceptionCauseMixin.__str__",
+   "file": "boltons/excutils.py",
+   "line": 143,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils.ExceptionCauseMixin._get_exc_str",
+   "file": "boltons/excutils.py",
+   "line": 131,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils.ExceptionCauseMixin._get_message",
+   "file": "boltons/excutils.py",
+   "line": 116,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils.ExceptionCauseMixin._get_trace_str",
+   "file": "boltons/excutils.py",
+   "line": 124,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.excutils._format_exc",
+   "file": "boltons/excutils.py",
+   "line": 160,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.AtomicSaver.__enter__",
+   "file": "boltons/fileutils.py",
+   "line": 463,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.AtomicSaver.__exit__",
+   "file": "boltons/fileutils.py",
+   "line": 467,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.AtomicSaver.__init__",
+   "file": "boltons/fileutils.py",
+   "line": 389,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.AtomicSaver._open_part_file",
+   "file": "boltons/fileutils.py",
+   "line": 412,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.AtomicSaver.setup",
+   "file": "boltons/fileutils.py",
+   "line": 439,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms._FilePermProperty.__get__",
+   "file": "boltons/fileutils.py",
+   "line": 122,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms._FilePermProperty.__init__",
+   "file": "boltons/fileutils.py",
+   "line": 118,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms._FilePermProperty.__set__",
+   "file": "boltons/fileutils.py",
+   "line": 127,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms._FilePermProperty._update_integer",
+   "file": "boltons/fileutils.py",
+   "line": 147,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms.__init__",
+   "file": "boltons/fileutils.py",
+   "line": 156,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms.__int__",
+   "file": "boltons/fileutils.py",
+   "line": 196,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms.__repr__",
+   "file": "boltons/fileutils.py",
+   "line": 207,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms.from_int",
+   "file": "boltons/fileutils.py",
+   "line": 164,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.FilePerms.from_path",
+   "file": "boltons/fileutils.py",
+   "line": 180,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.atomic_rename",
+   "file": "boltons/fileutils.py",
+   "line": 302,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.atomic_save",
+   "file": "boltons/fileutils.py",
+   "line": 249,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.iter_find_files",
+   "file": "boltons/fileutils.py",
+   "line": 492,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.replace",
+   "file": "boltons/fileutils.py",
+   "line": 281,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.fileutils.rotate_file",
+   "file": "boltons/fileutils.py",
+   "line": 697,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.BaseFormatField.__init__",
+   "file": "boltons/formatutils.py",
+   "line": 225,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.BaseFormatField.set_conv",
+   "file": "boltons/formatutils.py",
+   "line": 252,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.BaseFormatField.set_fname",
+   "file": "boltons/formatutils.py",
+   "line": 230,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.BaseFormatField.set_fspec",
+   "file": "boltons/formatutils.py",
+   "line": 240,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.DeferredValue.__format__",
+   "file": "boltons/formatutils.py",
+   "line": 344,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.DeferredValue.__init__",
+   "file": "boltons/formatutils.py",
+   "line": 310,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.DeferredValue.__str__",
+   "file": "boltons/formatutils.py",
+   "line": 335,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.DeferredValue.get_value",
+   "file": "boltons/formatutils.py",
+   "line": 315,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.construct_format_field_str",
+   "file": "boltons/formatutils.py",
+   "line": 82,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.get_format_args",
+   "file": "boltons/formatutils.py",
+   "line": 148,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.infer_positional_format_args",
+   "file": "boltons/formatutils.py",
+   "line": 115,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.split_format_str",
+   "file": "boltons/formatutils.py",
+   "line": 99,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.formatutils.tokenize_format_str",
+   "file": "boltons/formatutils.py",
+   "line": 195,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.CachedInstancePartial.__get__",
+   "file": "boltons/funcutils.py",
+   "line": 290,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.CachedInstancePartial.__partialmethod__",
+   "file": "boltons/funcutils.py",
+   "line": 284,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.CachedInstancePartial.__set_name__",
+   "file": "boltons/funcutils.py",
+   "line": 287,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.__init__",
+   "file": "boltons/funcutils.py",
+   "line": 767,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder._argspec_to_dict",
+   "file": "boltons/funcutils.py",
+   "line": 748,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder._compile",
+   "file": "boltons/funcutils.py",
+   "line": 1006,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.add_arg",
+   "file": "boltons/funcutils.py",
+   "line": 955,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.from_func",
+   "file": "boltons/funcutils.py",
+   "line": 847,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.get_arg_names",
+   "file": "boltons/funcutils.py",
+   "line": 948,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.get_defaults_dict",
+   "file": "boltons/funcutils.py",
+   "line": 937,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.get_func",
+   "file": "boltons/funcutils.py",
+   "line": 886,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.get_invocation_str",
+   "file": "boltons/funcutils.py",
+   "line": 801,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.get_sig_str",
+   "file": "boltons/funcutils.py",
+   "line": 781,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.FunctionBuilder.remove_arg",
+   "file": "boltons/funcutils.py",
+   "line": 973,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.InstancePartial.__get__",
+   "file": "boltons/funcutils.py",
+   "line": 263,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils._indent",
+   "file": "boltons/funcutils.py",
+   "line": 1026,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils._parse_wraps_expected",
+   "file": "boltons/funcutils.py",
+   "line": 626,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.copy_function",
+   "file": "boltons/funcutils.py",
+   "line": 165,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.format_exp_repr",
+   "file": "boltons/funcutils.py",
+   "line": 344,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.format_invocation",
+   "file": "boltons/funcutils.py",
+   "line": 313,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.format_nonexp_repr",
+   "file": "boltons/funcutils.py",
+   "line": 405,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.inspect_formatargspec",
+   "file": "boltons/funcutils.py",
+   "line": 56,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.mro_items",
+   "file": "boltons/funcutils.py",
+   "line": 137,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.noop",
+   "file": "boltons/funcutils.py",
+   "line": 1033,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.once",
+   "file": "boltons/funcutils.py",
+   "line": 1059,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.partial_ordering",
+   "file": "boltons/funcutils.py",
+   "line": 196,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.update_wrapper",
+   "file": "boltons/funcutils.py",
+   "line": 499,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.funcutils.wraps",
+   "file": "boltons/funcutils.py",
+   "line": 462,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.gcutils.GCToggler.__enter__",
+   "file": "boltons/gcutils.py",
+   "line": 171,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.gcutils.GCToggler.__exit__",
+   "file": "boltons/gcutils.py",
+   "line": 175,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.gcutils.GCToggler.__init__",
+   "file": "boltons/gcutils.py",
+   "line": 167,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.gcutils._all_types",
+   "file": "boltons/gcutils.py",
+   "line": 124,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.gcutils.get_all",
+   "file": "boltons/gcutils.py",
+   "line": 68,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.MultiFileReader.__init__",
+   "file": "boltons/ioutils.py",
+   "line": 550,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.MultiFileReader.read",
+   "file": "boltons/ioutils.py",
+   "line": 567,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.MultiFileReader.seek",
+   "file": "boltons/ioutils.py",
+   "line": 587,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO._rolled",
+   "file": "boltons/ioutils.py",
+   "line": 334,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.buffer",
+   "file": "boltons/ioutils.py",
+   "line": 338,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.len",
+   "file": "boltons/ioutils.py",
+   "line": 346,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.read",
+   "file": "boltons/ioutils.py",
+   "line": 298,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.readline",
+   "file": "boltons/ioutils.py",
+   "line": 313,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.readlines",
+   "file": "boltons/ioutils.py",
+   "line": 320,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.rollover",
+   "file": "boltons/ioutils.py",
+   "line": 323,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.seek",
+   "file": "boltons/ioutils.py",
+   "line": 309,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.tell",
+   "file": "boltons/ioutils.py",
+   "line": 358,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledBytesIO.write",
+   "file": "boltons/ioutils.py",
+   "line": 302,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__bool__",
+   "file": "boltons/ioutils.py",
+   "line": 270,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__enter__",
+   "file": "boltons/ioutils.py",
+   "line": 231,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__eq__",
+   "file": "boltons/ioutils.py",
+   "line": 238,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__exit__",
+   "file": "boltons/ioutils.py",
+   "line": 235,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__init__",
+   "file": "boltons/ioutils.py",
+   "line": 72,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__iter__",
+   "file": "boltons/ioutils.py",
+   "line": 227,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__len__",
+   "file": "boltons/ioutils.py",
+   "line": 224,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__ne__",
+   "file": "boltons/ioutils.py",
+   "line": 267,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.__next__",
+   "file": "boltons/ioutils.py",
+   "line": 210,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase._checkClosed",
+   "file": "boltons/ioutils.py",
+   "line": 76,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase._file",
+   "file": "boltons/ioutils.py",
+   "line": 140,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase._get_softspace",
+   "file": "boltons/ioutils.py",
+   "line": 131,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase._set_softspace",
+   "file": "boltons/ioutils.py",
+   "line": 134,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.buf",
+   "file": "boltons/ioutils.py",
+   "line": 163,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.close",
+   "file": "boltons/ioutils.py",
+   "line": 143,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.closed",
+   "file": "boltons/ioutils.py",
+   "line": 155,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.fileno",
+   "file": "boltons/ioutils.py",
+   "line": 166,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.flush",
+   "file": "boltons/ioutils.py",
+   "line": 146,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.getvalue",
+   "file": "boltons/ioutils.py",
+   "line": 192,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.isatty",
+   "file": "boltons/ioutils.py",
+   "line": 150,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.pos",
+   "file": "boltons/ioutils.py",
+   "line": 159,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.truncate",
+   "file": "boltons/ioutils.py",
+   "line": 170,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.writable",
+   "file": "boltons/ioutils.py",
+   "line": 207,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledIOBase.writelines",
+   "file": "boltons/ioutils.py",
+   "line": 101,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.__init__",
+   "file": "boltons/ioutils.py",
+   "line": 381,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO._rolled",
+   "file": "boltons/ioutils.py",
+   "line": 485,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO._traverse_codepoints",
+   "file": "boltons/ioutils.py",
+   "line": 404,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.buffer",
+   "file": "boltons/ioutils.py",
+   "line": 477,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.len",
+   "file": "boltons/ioutils.py",
+   "line": 505,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.read",
+   "file": "boltons/ioutils.py",
+   "line": 385,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.readline",
+   "file": "boltons/ioutils.py",
+   "line": 462,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.readlines",
+   "file": "boltons/ioutils.py",
+   "line": 471,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.rollover",
+   "file": "boltons/ioutils.py",
+   "line": 488,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.seek",
+   "file": "boltons/ioutils.py",
+   "line": 430,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.tell",
+   "file": "boltons/ioutils.py",
+   "line": 499,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.SpooledStringIO.write",
+   "file": "boltons/ioutils.py",
+   "line": 391,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.ioutils.is_text_fileobj",
+   "file": "boltons/ioutils.py",
+   "line": 519,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.GUIDerator.__init__",
+   "file": "boltons/iterutils.py",
+   "line": 1528,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.GUIDerator.__next__",
+   "file": "boltons/iterutils.py",
+   "line": 1549,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.GUIDerator.reseed",
+   "file": "boltons/iterutils.py",
+   "line": 1537,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.SequentialGUIDerator.__next__",
+   "file": "boltons/iterutils.py",
+   "line": 1592,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.SequentialGUIDerator.reseed",
+   "file": "boltons/iterutils.py",
+   "line": 1586,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils._validate_positive_int",
+   "file": "boltons/iterutils.py",
+   "line": 311,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.backoff",
+   "file": "boltons/iterutils.py",
+   "line": 607,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.backoff_iter",
+   "file": "boltons/iterutils.py",
+   "line": 624,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.bucketize",
+   "file": "boltons/iterutils.py",
+   "line": 724,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.chunk_ranges",
+   "file": "boltons/iterutils.py",
+   "line": 397,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.chunked",
+   "file": "boltons/iterutils.py",
+   "line": 288,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.chunked_filter",
+   "file": "boltons/iterutils.py",
+   "line": 363,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.chunked_iter",
+   "file": "boltons/iterutils.py",
+   "line": 318,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.default_enter",
+   "file": "boltons/iterutils.py",
+   "line": 1104,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.default_exit",
+   "file": "boltons/iterutils.py",
+   "line": 1128,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.first",
+   "file": "boltons/iterutils.py",
+   "line": 1013,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.flatten",
+   "file": "boltons/iterutils.py",
+   "line": 1057,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.flatten_iter",
+   "file": "boltons/iterutils.py",
+   "line": 1042,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.frange",
+   "file": "boltons/iterutils.py",
+   "line": 576,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.get_path",
+   "file": "boltons/iterutils.py",
+   "line": 1379,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.is_collection",
+   "file": "boltons/iterutils.py",
+   "line": 95,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.is_iterable",
+   "file": "boltons/iterutils.py",
+   "line": 61,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.is_scalar",
+   "file": "boltons/iterutils.py",
+   "line": 79,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.lstrip",
+   "file": "boltons/iterutils.py",
+   "line": 195,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.lstrip_iter",
+   "file": "boltons/iterutils.py",
+   "line": 207,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.one",
+   "file": "boltons/iterutils.py",
+   "line": 978,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.pairwise",
+   "file": "boltons/iterutils.py",
+   "line": 455,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.pairwise_iter",
+   "file": "boltons/iterutils.py",
+   "line": 479,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.partition",
+   "file": "boltons/iterutils.py",
+   "line": 809,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.redundant",
+   "file": "boltons/iterutils.py",
+   "line": 915,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.remap",
+   "file": "boltons/iterutils.py",
+   "line": 1153,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.research",
+   "file": "boltons/iterutils.py",
+   "line": 1440,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.rstrip",
+   "file": "boltons/iterutils.py",
+   "line": 225,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.rstrip_iter",
+   "file": "boltons/iterutils.py",
+   "line": 237,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.same",
+   "file": "boltons/iterutils.py",
+   "line": 1068,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.soft_sorted",
+   "file": "boltons/iterutils.py",
+   "line": 1604,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.split",
+   "file": "boltons/iterutils.py",
+   "line": 109,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.split_iter",
+   "file": "boltons/iterutils.py",
+   "line": 121,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.strip",
+   "file": "boltons/iterutils.py",
+   "line": 264,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.strip_iter",
+   "file": "boltons/iterutils.py",
+   "line": 276,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.unique",
+   "file": "boltons/iterutils.py",
+   "line": 865,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.unique_iter",
+   "file": "boltons/iterutils.py",
+   "line": 879,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.untyped_sorted",
+   "file": "boltons/iterutils.py",
+   "line": 1653,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.windowed",
+   "file": "boltons/iterutils.py",
+   "line": 504,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.windowed_iter",
+   "file": "boltons/iterutils.py",
+   "line": 512,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.iterutils.xfrange",
+   "file": "boltons/iterutils.py",
+   "line": 553,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator.__init__",
+   "file": "boltons/jsonutils.py",
+   "line": 149,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator.__iter__",
+   "file": "boltons/jsonutils.py",
+   "line": 214,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator._align_to_newline",
+   "file": "boltons/jsonutils.py",
+   "line": 181,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator._init_rel_seek",
+   "file": "boltons/jsonutils.py",
+   "line": 198,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator.cur_byte_pos",
+   "file": "boltons/jsonutils.py",
+   "line": 177,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.JSONLIterator.next",
+   "file": "boltons/jsonutils.py",
+   "line": 217,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.jsonutils.reverse_iter_lines",
+   "file": "boltons/jsonutils.py",
+   "line": 51,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__add__",
+   "file": "boltons/listutils.py",
+   "line": 336,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__delitem__",
+   "file": "boltons/listutils.py",
+   "line": 260,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__eq__",
+   "file": "boltons/listutils.py",
+   "line": 316,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__ge__",
+   "file": "boltons/listutils.py",
+   "line": 331,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__getitem__",
+   "file": "boltons/listutils.py",
+   "line": 246,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__gt__",
+   "file": "boltons/listutils.py",
+   "line": 328,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__iadd__",
+   "file": "boltons/listutils.py",
+   "line": 346,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__imul__",
+   "file": "boltons/listutils.py",
+   "line": 355,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__init__",
+   "file": "boltons/listutils.py",
+   "line": 97,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__iter__",
+   "file": "boltons/listutils.py",
+   "line": 231,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__le__",
+   "file": "boltons/listutils.py",
+   "line": 325,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__len__",
+   "file": "boltons/listutils.py",
+   "line": 237,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__lt__",
+   "file": "boltons/listutils.py",
+   "line": 322,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__mul__",
+   "file": "boltons/listutils.py",
+   "line": 350,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__ne__",
+   "file": "boltons/listutils.py",
+   "line": 319,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__radd__",
+   "file": "boltons/listutils.py",
+   "line": 341,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__reduce__",
+   "file": "boltons/listutils.py",
+   "line": 309,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__repr__",
+   "file": "boltons/listutils.py",
+   "line": 306,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__reversed__",
+   "file": "boltons/listutils.py",
+   "line": 234,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.__setitem__",
+   "file": "boltons/listutils.py",
+   "line": 273,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList._as_list",
+   "file": "boltons/listutils.py",
+   "line": 313,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList._balance_list",
+   "file": "boltons/listutils.py",
+   "line": 122,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList._cur_size_limit",
+   "file": "boltons/listutils.py",
+   "line": 103,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList._translate_index",
+   "file": "boltons/listutils.py",
+   "line": 107,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.clear",
+   "file": "boltons/listutils.py",
+   "line": 364,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.copy",
+   "file": "boltons/listutils.py",
+   "line": 369,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.del_slice",
+   "file": "boltons/listutils.py",
+   "line": 191,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.extend",
+   "file": "boltons/listutils.py",
+   "line": 155,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.from_iterable",
+   "file": "boltons/listutils.py",
+   "line": 228,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.index",
+   "file": "boltons/listutils.py",
+   "line": 395,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.insert",
+   "file": "boltons/listutils.py",
+   "line": 136,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.iter_slice",
+   "file": "boltons/listutils.py",
+   "line": 184,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.pop",
+   "file": "boltons/listutils.py",
+   "line": 160,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.remove",
+   "file": "boltons/listutils.py",
+   "line": 361,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.BarrelList.sort",
+   "file": "boltons/listutils.py",
+   "line": 372,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.SplayList.shift",
+   "file": "boltons/listutils.py",
+   "line": 423,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.listutils.SplayList.swap",
+   "file": "boltons/listutils.py",
+   "line": 429,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__and__",
+   "file": "boltons/mathutils.py",
+   "line": 195,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__eq__",
+   "file": "boltons/mathutils.py",
+   "line": 185,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__getitem__",
+   "file": "boltons/mathutils.py",
+   "line": 171,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__init__",
+   "file": "boltons/mathutils.py",
+   "line": 140,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__len__",
+   "file": "boltons/mathutils.py",
+   "line": 182,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__lshift__",
+   "file": "boltons/mathutils.py",
+   "line": 200,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__or__",
+   "file": "boltons/mathutils.py",
+   "line": 190,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.__rshift__",
+   "file": "boltons/mathutils.py",
+   "line": 203,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.as_bin",
+   "file": "boltons/mathutils.py",
+   "line": 212,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.as_bytes",
+   "file": "boltons/mathutils.py",
+   "line": 228,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.as_hex",
+   "file": "boltons/mathutils.py",
+   "line": 217,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.as_int",
+   "file": "boltons/mathutils.py",
+   "line": 225,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.as_list",
+   "file": "boltons/mathutils.py",
+   "line": 209,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.from_bin",
+   "file": "boltons/mathutils.py",
+   "line": 236,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.from_bytes",
+   "file": "boltons/mathutils.py",
+   "line": 254,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.from_hex",
+   "file": "boltons/mathutils.py",
+   "line": 240,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.from_int",
+   "file": "boltons/mathutils.py",
+   "line": 250,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.Bits.from_list",
+   "file": "boltons/mathutils.py",
+   "line": 232,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.ceil",
+   "file": "boltons/mathutils.py",
+   "line": 72,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.clamp",
+   "file": "boltons/mathutils.py",
+   "line": 40,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.mathutils.floor",
+   "file": "boltons/mathutils.py",
+   "line": 97,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.namedutils.namedlist",
+   "file": "boltons/namedutils.py",
+   "line": 286,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.namedutils.namedtuple",
+   "file": "boltons/namedutils.py",
+   "line": 123,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.pathutils.augpath",
+   "file": "boltons/pathutils.py",
+   "line": 53,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.pathutils.expandpath",
+   "file": "boltons/pathutils.py",
+   "line": 165,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.pathutils.shrinkuser",
+   "file": "boltons/pathutils.py",
+   "line": 134,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.__init__",
+   "file": "boltons/queueutils.py",
+   "line": 108,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.__len__",
+   "file": "boltons/queueutils.py",
+   "line": 187,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue._cull",
+   "file": "boltons/queueutils.py",
+   "line": 147,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.add",
+   "file": "boltons/queueutils.py",
+   "line": 124,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.peek",
+   "file": "boltons/queueutils.py",
+   "line": 158,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.pop",
+   "file": "boltons/queueutils.py",
+   "line": 172,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.BasePriorityQueue.remove",
+   "file": "boltons/queueutils.py",
+   "line": 140,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.HeapPriorityQueue._pop_entry",
+   "file": "boltons/queueutils.py",
+   "line": 199,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.HeapPriorityQueue._push_entry",
+   "file": "boltons/queueutils.py",
+   "line": 203,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.SortedPriorityQueue._pop_entry",
+   "file": "boltons/queueutils.py",
+   "line": 215,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.queueutils.SortedPriorityQueue._push_entry",
+   "file": "boltons/queueutils.py",
+   "line": 219,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__contains__",
+   "file": "boltons/setutils.py",
+   "line": 224,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__eq__",
+   "file": "boltons/setutils.py",
+   "line": 237,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__getitem__",
+   "file": "boltons/setutils.py",
+   "line": 448,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__iand__",
+   "file": "boltons/setutils.py",
+   "line": 417,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__init__",
+   "file": "boltons/setutils.py",
+   "line": 112,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__ior__",
+   "file": "boltons/setutils.py",
+   "line": 413,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__iter__",
+   "file": "boltons/setutils.py",
+   "line": 227,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__ixor__",
+   "file": "boltons/setutils.py",
+   "line": 425,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__len__",
+   "file": "boltons/setutils.py",
+   "line": 221,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__repr__",
+   "file": "boltons/setutils.py",
+   "line": 234,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__reversed__",
+   "file": "boltons/setutils.py",
+   "line": 230,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.__rsub__",
+   "file": "boltons/setutils.py",
+   "line": 365,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._add_dead",
+   "file": "boltons/setutils.py",
+   "line": 186,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._as_container",
+   "file": "boltons/setutils.py",
+   "line": 311,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._bulk_discard",
+   "file": "boltons/setutils.py",
+   "line": 207,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._compact",
+   "file": "boltons/setutils.py",
+   "line": 126,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._cull",
+   "file": "boltons/setutils.py",
+   "line": 139,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._dead_index_count",
+   "file": "boltons/setutils.py",
+   "line": 123,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._discard_many",
+   "file": "boltons/setutils.py",
+   "line": 395,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._get_apparent_index",
+   "file": "boltons/setutils.py",
+   "line": 174,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet._get_real_index",
+   "file": "boltons/setutils.py",
+   "line": 160,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.add",
+   "file": "boltons/setutils.py",
+   "line": 251,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.difference",
+   "file": "boltons/setutils.py",
+   "line": 347,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.difference_update",
+   "file": "boltons/setutils.py",
+   "line": 388,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.discard",
+   "file": "boltons/setutils.py",
+   "line": 267,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.from_iterable",
+   "file": "boltons/setutils.py",
+   "line": 246,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.index",
+   "file": "boltons/setutils.py",
+   "line": 501,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.intersection",
+   "file": "boltons/setutils.py",
+   "line": 329,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.intersection_update",
+   "file": "boltons/setutils.py",
+   "line": 381,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.iter_slice",
+   "file": "boltons/setutils.py",
+   "line": 429,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.pop",
+   "file": "boltons/setutils.py",
+   "line": 459,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.remove",
+   "file": "boltons/setutils.py",
+   "line": 257,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.symmetric_difference",
+   "file": "boltons/setutils.py",
+   "line": 354,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.symmetric_difference_update",
+   "file": "boltons/setutils.py",
+   "line": 402,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.union",
+   "file": "boltons/setutils.py",
+   "line": 307,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.IndexedSet.update",
+   "file": "boltons/setutils.py",
+   "line": 370,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__and__",
+   "file": "boltons/setutils.py",
+   "line": 682,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__bool__",
+   "file": "boltons/setutils.py",
+   "line": 999,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__contains__",
+   "file": "boltons/setutils.py",
+   "line": 653,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__eq__",
+   "file": "boltons/setutils.py",
+   "line": 979,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__ge__",
+   "file": "boltons/setutils.py",
+   "line": 890,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__gt__",
+   "file": "boltons/setutils.py",
+   "line": 905,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__hash__",
+   "file": "boltons/setutils.py",
+   "line": 986,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__iand__",
+   "file": "boltons/setutils.py",
+   "line": 699,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__init__",
+   "file": "boltons/setutils.py",
+   "line": 625,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__ior__",
+   "file": "boltons/setutils.py",
+   "line": 738,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__isub__",
+   "file": "boltons/setutils.py",
+   "line": 963,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__iter__",
+   "file": "boltons/setutils.py",
+   "line": 994,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__le__",
+   "file": "boltons/setutils.py",
+   "line": 853,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__len__",
+   "file": "boltons/setutils.py",
+   "line": 989,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__lt__",
+   "file": "boltons/setutils.py",
+   "line": 868,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__or__",
+   "file": "boltons/setutils.py",
+   "line": 721,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__repr__",
+   "file": "boltons/setutils.py",
+   "line": 634,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__rsub__",
+   "file": "boltons/setutils.py",
+   "line": 941,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__sub__",
+   "file": "boltons/setutils.py",
+   "line": 926,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.__xor__",
+   "file": "boltons/setutils.py",
+   "line": 797,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.add",
+   "file": "boltons/setutils.py",
+   "line": 658,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.complement",
+   "file": "boltons/setutils.py",
+   "line": 649,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.complemented",
+   "file": "boltons/setutils.py",
+   "line": 639,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.discard",
+   "file": "boltons/setutils.py",
+   "line": 773,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.isdisjoint",
+   "file": "boltons/setutils.py",
+   "line": 831,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.pop",
+   "file": "boltons/setutils.py",
+   "line": 671,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.remove",
+   "file": "boltons/setutils.py",
+   "line": 665,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._ComplementSet.update",
+   "file": "boltons/setutils.py",
+   "line": 754,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._norm_args_notimplemented",
+   "file": "boltons/setutils.py",
+   "line": 608,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils._norm_args_typeerror",
+   "file": "boltons/setutils.py",
+   "line": 597,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.setutils.complement",
+   "file": "boltons/setutils.py",
+   "line": 510,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.__init__",
+   "file": "boltons/socketutils.py",
+   "line": 145,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.buffer",
+   "file": "boltons/socketutils.py",
+   "line": 479,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.close",
+   "file": "boltons/socketutils.py",
+   "line": 561,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.family",
+   "file": "boltons/socketutils.py",
+   "line": 525,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.fileno",
+   "file": "boltons/socketutils.py",
+   "line": 549,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.flush",
+   "file": "boltons/socketutils.py",
+   "line": 473,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.getpeername",
+   "file": "boltons/socketutils.py",
+   "line": 495,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.getrecvbuffer",
+   "file": "boltons/socketutils.py",
+   "line": 187,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.getsendbuffer",
+   "file": "boltons/socketutils.py",
+   "line": 192,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.getsockname",
+   "file": "boltons/socketutils.py",
+   "line": 489,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.gettimeout",
+   "file": "boltons/socketutils.py",
+   "line": 175,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.proto",
+   "file": "boltons/socketutils.py",
+   "line": 535,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.recv",
+   "file": "boltons/socketutils.py",
+   "line": 197,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.recv_close",
+   "file": "boltons/socketutils.py",
+   "line": 260,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.recv_size",
+   "file": "boltons/socketutils.py",
+   "line": 366,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.recv_until",
+   "file": "boltons/socketutils.py",
+   "line": 284,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.send",
+   "file": "boltons/socketutils.py",
+   "line": 423,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.sendall",
+   "file": "boltons/socketutils.py",
+   "line": 467,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.setblocking",
+   "file": "boltons/socketutils.py",
+   "line": 178,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.settimeout",
+   "file": "boltons/socketutils.py",
+   "line": 171,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.shutdown",
+   "file": "boltons/socketutils.py",
+   "line": 577,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.BufferedSocket.type",
+   "file": "boltons/socketutils.py",
+   "line": 518,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.MessageTooLong.__init__",
+   "file": "boltons/socketutils.py",
+   "line": 624,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringMessageTooLong.__init__",
+   "file": "boltons/socketutils.py",
+   "line": 738,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket.__init__",
+   "file": "boltons/socketutils.py",
+   "line": 655,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket._calc_msgsize_maxsize",
+   "file": "boltons/socketutils.py",
+   "line": 671,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket.read_ns",
+   "file": "boltons/socketutils.py",
+   "line": 674,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket.setmaxsize",
+   "file": "boltons/socketutils.py",
+   "line": 667,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket.settimeout",
+   "file": "boltons/socketutils.py",
+   "line": 664,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.NetstringSocket.write_ns",
+   "file": "boltons/socketutils.py",
+   "line": 701,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.socketutils.Timeout.__init__",
+   "file": "boltons/socketutils.py",
+   "line": 639,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.__init__",
+   "file": "boltons/statsutils.py",
+   "line": 174,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_count",
+   "file": "boltons/statsutils.py",
+   "line": 234,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_iqr",
+   "file": "boltons/statsutils.py",
+   "line": 319,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_kurtosis",
+   "file": "boltons/statsutils.py",
+   "line": 428,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_max",
+   "file": "boltons/statsutils.py",
+   "line": 258,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_mean",
+   "file": "boltons/statsutils.py",
+   "line": 245,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_median",
+   "file": "boltons/statsutils.py",
+   "line": 282,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_median_abs_dev",
+   "file": "boltons/statsutils.py",
+   "line": 373,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_min",
+   "file": "boltons/statsutils.py",
+   "line": 270,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_mode",
+   "file": "boltons/statsutils.py",
+   "line": 298,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_pearson_type",
+   "file": "boltons/statsutils.py",
+   "line": 452,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_rel_std_dev",
+   "file": "boltons/statsutils.py",
+   "line": 388,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_skewness",
+   "file": "boltons/statsutils.py",
+   "line": 404,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_std_dev",
+   "file": "boltons/statsutils.py",
+   "line": 363,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_trimean",
+   "file": "boltons/statsutils.py",
+   "line": 333,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._calc_variance",
+   "file": "boltons/statsutils.py",
+   "line": 351,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._get_bin_bounds",
+   "file": "boltons/statsutils.py",
+   "line": 565,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._get_pow_diffs",
+   "file": "boltons/statsutils.py",
+   "line": 558,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._get_quantile",
+   "file": "boltons/statsutils.py",
+   "line": 493,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats._get_sorted_data",
+   "file": "boltons/statsutils.py",
+   "line": 196,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.clear_cache",
+   "file": "boltons/statsutils.py",
+   "line": 215,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.describe",
+   "file": "boltons/statsutils.py",
+   "line": 698,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.format_histogram",
+   "file": "boltons/statsutils.py",
+   "line": 645,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.get_histogram_counts",
+   "file": "boltons/statsutils.py",
+   "line": 595,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.Stats.get_quantile",
+   "file": "boltons/statsutils.py",
+   "line": 501,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils._StatsProperty.__get__",
+   "file": "boltons/statsutils.py",
+   "line": 144,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils._StatsProperty.__init__",
+   "file": "boltons/statsutils.py",
+   "line": 135,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils._get_conv_func",
+   "file": "boltons/statsutils.py",
+   "line": 788,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.describe",
+   "file": "boltons/statsutils.py",
+   "line": 766,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.statsutils.format_histogram_counts",
+   "file": "boltons/statsutils.py",
+   "line": 811,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.DeaccenterDict.__missing__",
+   "file": "boltons/strutils.py",
+   "line": 474,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.HTMLTextExtractor.__init__",
+   "file": "boltons/strutils.py",
+   "line": 585,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.HTMLTextExtractor.get_text",
+   "file": "boltons/strutils.py",
+   "line": 607,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.HTMLTextExtractor.handle_data",
+   "file": "boltons/strutils.py",
+   "line": 589,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.MultiReplace.__init__",
+   "file": "boltons/strutils.py",
+   "line": 1198,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.MultiReplace._get_value",
+   "file": "boltons/strutils.py",
+   "line": 1240,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.MultiReplace.sub",
+   "file": "boltons/strutils.py",
+   "line": 1244,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils._match_case",
+   "file": "boltons/strutils.py",
+   "line": 268,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.a10n",
+   "file": "boltons/strutils.py",
+   "line": 342,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.args2cmd",
+   "file": "boltons/strutils.py",
+   "line": 807,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.args2sh",
+   "file": "boltons/strutils.py",
+   "line": 773,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.asciify",
+   "file": "boltons/strutils.py",
+   "line": 417,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.bytes2human",
+   "file": "boltons/strutils.py",
+   "line": 555,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.camel2under",
+   "file": "boltons/strutils.py",
+   "line": 69,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.cardinalize",
+   "file": "boltons/strutils.py",
+   "line": 186,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.complement_int_list",
+   "file": "boltons/strutils.py",
+   "line": 1013,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.ellipsize",
+   "file": "boltons/strutils.py",
+   "line": 1348,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.find_hashtags",
+   "file": "boltons/strutils.py",
+   "line": 325,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.format_int_list",
+   "file": "boltons/strutils.py",
+   "line": 923,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.gunzip_bytes",
+   "file": "boltons/strutils.py",
+   "line": 630,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.gzip_bytes",
+   "file": "boltons/strutils.py",
+   "line": 645,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.html2text",
+   "file": "boltons/strutils.py",
+   "line": 611,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.human_readable_list",
+   "file": "boltons/strutils.py",
+   "line": 1317,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.indent",
+   "file": "boltons/strutils.py",
+   "line": 704,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.int_ranges_from_int_list",
+   "file": "boltons/strutils.py",
+   "line": 1101,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.is_ascii",
+   "file": "boltons/strutils.py",
+   "line": 445,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.is_uuid",
+   "file": "boltons/strutils.py",
+   "line": 720,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.iter_splitlines",
+   "file": "boltons/strutils.py",
+   "line": 672,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.multi_replace",
+   "file": "boltons/strutils.py",
+   "line": 1256,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.ordinalize",
+   "file": "boltons/strutils.py",
+   "line": 150,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.parse_int_list",
+   "file": "boltons/strutils.py",
+   "line": 886,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.pluralize",
+   "file": "boltons/strutils.py",
+   "line": 242,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.removeprefix",
+   "file": "boltons/strutils.py",
+   "line": 1303,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.singularize",
+   "file": "boltons/strutils.py",
+   "line": 201,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.slugify",
+   "file": "boltons/strutils.py",
+   "line": 89,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.split_punct_ws",
+   "file": "boltons/strutils.py",
+   "line": 115,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.strip_ansi",
+   "file": "boltons/strutils.py",
+   "line": 379,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.under2camel",
+   "file": "boltons/strutils.py",
+   "line": 79,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.unit_len",
+   "file": "boltons/strutils.py",
+   "line": 126,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.strutils.unwrap_text",
+   "file": "boltons/strutils.py",
+   "line": 1273,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.DictInputType.check_type",
+   "file": "boltons/tableutils.py",
+   "line": 122,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.DictInputType.get_entry",
+   "file": "boltons/tableutils.py",
+   "line": 128,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.DictInputType.get_entry_seq",
+   "file": "boltons/tableutils.py",
+   "line": 131,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.DictInputType.guess_headers",
+   "file": "boltons/tableutils.py",
+   "line": 125,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.InputType.__init__",
+   "file": "boltons/tableutils.py",
+   "line": 114,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.ListInputType.check_type",
+   "file": "boltons/tableutils.py",
+   "line": 168,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.ListInputType.get_entry_seq",
+   "file": "boltons/tableutils.py",
+   "line": 177,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.ObjectInputType.get_entry",
+   "file": "boltons/tableutils.py",
+   "line": 154,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.ObjectInputType.guess_headers",
+   "file": "boltons/tableutils.py",
+   "line": 139,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.__init__",
+   "file": "boltons/tableutils.py",
+   "line": 263,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.__len__",
+   "file": "boltons/tableutils.py",
+   "line": 417,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.__repr__",
+   "file": "boltons/tableutils.py",
+   "line": 423,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table._add_horizontal_html_lines",
+   "file": "boltons/tableutils.py",
+   "line": 507,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table._add_vertical_html_lines",
+   "file": "boltons/tableutils.py",
+   "line": 536,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table._fill",
+   "file": "boltons/tableutils.py",
+   "line": 295,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table._set_width",
+   "file": "boltons/tableutils.py",
+   "line": 285,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.extend",
+   "file": "boltons/tableutils.py",
+   "line": 275,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.from_data",
+   "file": "boltons/tableutils.py",
+   "line": 337,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.from_dict",
+   "file": "boltons/tableutils.py",
+   "line": 306,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.from_object",
+   "file": "boltons/tableutils.py",
+   "line": 326,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.get_cell_html",
+   "file": "boltons/tableutils.py",
+   "line": 499,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.to_html",
+   "file": "boltons/tableutils.py",
+   "line": 430,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.Table.to_text",
+   "file": "boltons/tableutils.py",
+   "line": 560,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.escape_html",
+   "file": "boltons/tableutils.py",
+   "line": 98,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tableutils.to_text",
+   "file": "boltons/tableutils.py",
+   "line": 84,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 90,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.__repr__",
+   "file": "boltons/tbutils.py",
+   "line": 146,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.from_current",
+   "file": "boltons/tbutils.py",
+   "line": 112,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.from_frame",
+   "file": "boltons/tbutils.py",
+   "line": 118,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.from_tb",
+   "file": "boltons/tbutils.py",
+   "line": 130,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.tb_frame_str",
+   "file": "boltons/tbutils.py",
+   "line": 154,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.Callpoint.to_dict",
+   "file": "boltons/tbutils.py",
+   "line": 99,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 452,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint._populate_context_lines",
+   "file": "boltons/tbutils.py",
+   "line": 474,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint._populate_local_reprs",
+   "file": "boltons/tbutils.py",
+   "line": 489,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint.from_frame",
+   "file": "boltons/tbutils.py",
+   "line": 459,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint.from_tb",
+   "file": "boltons/tbutils.py",
+   "line": 467,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ContextualCallpoint.to_dict",
+   "file": "boltons/tbutils.py",
+   "line": 499,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ExceptionInfo.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 383,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ExceptionInfo.from_current",
+   "file": "boltons/tbutils.py",
+   "line": 404,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ExceptionInfo.from_exc_info",
+   "file": "boltons/tbutils.py",
+   "line": 390,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ExceptionInfo.get_formatted",
+   "file": "boltons/tbutils.py",
+   "line": 430,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ParsedException.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 683,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ParsedException.__repr__",
+   "file": "boltons/tbutils.py",
+   "line": 705,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ParsedException.from_string",
+   "file": "boltons/tbutils.py",
+   "line": 747,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.ParsedException.to_string",
+   "file": "boltons/tbutils.py",
+   "line": 710,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.TracebackInfo.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 246,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.TracebackInfo.__str__",
+   "file": "boltons/tbutils.py",
+   "line": 341,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.TracebackInfo.from_traceback",
+   "file": "boltons/tbutils.py",
+   "line": 281,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.TracebackInfo.get_formatted",
+   "file": "boltons/tbutils.py",
+   "line": 344,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._DeferredLine.__init__",
+   "file": "boltons/tbutils.py",
+   "line": 184,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._DeferredLine.__len__",
+   "file": "boltons/tbutils.py",
+   "line": 220,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._DeferredLine.__repr__",
+   "file": "boltons/tbutils.py",
+   "line": 217,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._DeferredLine.__str__",
+   "file": "boltons/tbutils.py",
+   "line": 200,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._format_final_exc_line",
+   "file": "boltons/tbutils.py",
+   "line": 626,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils._some_str",
+   "file": "boltons/tbutils.py",
+   "line": 618,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.fix_print_exception",
+   "file": "boltons/tbutils.py",
+   "line": 657,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.format_exception_only",
+   "file": "boltons/tbutils.py",
+   "line": 568,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.tbutils.print_exception",
+   "file": "boltons/tbutils.py",
+   "line": 635,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.ConstantTZInfo.__init__",
+   "file": "boltons/timeutils.py",
+   "line": 474,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.ConstantTZInfo.dst",
+   "file": "boltons/timeutils.py",
+   "line": 488,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.ConstantTZInfo.utcoffset",
+   "file": "boltons/timeutils.py",
+   "line": 482,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone.__init__",
+   "file": "boltons/timeutils.py",
+   "line": 585,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone._dst_range",
+   "file": "boltons/timeutils.py",
+   "line": 603,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone.dst",
+   "file": "boltons/timeutils.py",
+   "line": 615,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone.fromutc",
+   "file": "boltons/timeutils.py",
+   "line": 641,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone.tzname",
+   "file": "boltons/timeutils.py",
+   "line": 594,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.USTimeZone.utcoffset",
+   "file": "boltons/timeutils.py",
+   "line": 600,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils._cardinalize_time_unit",
+   "file": "boltons/timeutils.py",
+   "line": 227,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils._first_sunday_on_or_after",
+   "file": "boltons/timeutils.py",
+   "line": 546,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.daterange",
+   "file": "boltons/timeutils.py",
+   "line": 343,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.decimal_relative_time",
+   "file": "boltons/timeutils.py",
+   "line": 235,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.dt_to_timestamp",
+   "file": "boltons/timeutils.py",
+   "line": 66,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.isoparse",
+   "file": "boltons/timeutils.py",
+   "line": 102,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.parse_timedelta",
+   "file": "boltons/timeutils.py",
+   "line": 178,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.relative_time",
+   "file": "boltons/timeutils.py",
+   "line": 284,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.timeutils.strpdate",
+   "file": "boltons/timeutils.py",
+   "line": 316,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.typeutils.get_all_subclasses",
+   "file": "boltons/typeutils.py",
+   "line": 133,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.typeutils.issubclass",
+   "file": "boltons/typeutils.py",
+   "line": 108,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.typeutils.make_sentinel",
+   "file": "boltons/typeutils.py",
+   "line": 42,
+   "test_files": 26,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.QueryParamDict.from_text",
+   "file": "boltons/urlutils.py",
+   "line": 1591,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.QueryParamDict.to_text",
+   "file": "boltons/urlutils.py",
+   "line": 1598,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.__eq__",
+   "file": "boltons/urlutils.py",
+   "line": 809,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.__init__",
+   "file": "boltons/urlutils.py",
+   "line": 478,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.__ne__",
+   "file": "boltons/urlutils.py",
+   "line": 815,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.__repr__",
+   "file": "boltons/urlutils.py",
+   "line": 799,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.__str__",
+   "file": "boltons/urlutils.py",
+   "line": 803,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.default_port",
+   "file": "boltons/urlutils.py",
+   "line": 623,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.from_parts",
+   "file": "boltons/urlutils.py",
+   "line": 525,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.get_authority",
+   "file": "boltons/urlutils.py",
+   "line": 705,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.navigate",
+   "file": "boltons/urlutils.py",
+   "line": 653,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.normalize",
+   "file": "boltons/urlutils.py",
+   "line": 637,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.path",
+   "file": "boltons/urlutils.py",
+   "line": 576,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.query_params",
+   "file": "boltons/urlutils.py",
+   "line": 562,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.to_text",
+   "file": "boltons/urlutils.py",
+   "line": 751,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.URL.uses_netloc",
+   "file": "boltons/urlutils.py",
+   "line": 588,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils._make_quote_map",
+   "file": "boltons/urlutils.py",
+   "line": 214,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.cachedproperty.__get__",
+   "file": "boltons/urlutils.py",
+   "line": 411,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.cachedproperty.__init__",
+   "file": "boltons/urlutils.py",
+   "line": 407,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.find_all_links",
+   "file": "boltons/urlutils.py",
+   "line": 136,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.parse_host",
+   "file": "boltons/urlutils.py",
+   "line": 851,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.parse_qsl",
+   "file": "boltons/urlutils.py",
+   "line": 958,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.parse_url",
+   "file": "boltons/urlutils.py",
+   "line": 891,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.quote_fragment_part",
+   "file": "boltons/urlutils.py",
+   "line": 255,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.quote_path_part",
+   "file": "boltons/urlutils.py",
+   "line": 233,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.quote_query_part",
+   "file": "boltons/urlutils.py",
+   "line": 244,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.quote_userinfo_part",
+   "file": "boltons/urlutils.py",
+   "line": 266,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.register_scheme",
+   "file": "boltons/urlutils.py",
+   "line": 333,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.resolve_path_parts",
+   "file": "boltons/urlutils.py",
+   "line": 374,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.to_unicode",
+   "file": "boltons/urlutils.py",
+   "line": 123,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.unquote",
+   "file": "boltons/urlutils.py",
+   "line": 279,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "boltons.urlutils.unquote_to_bytes",
+   "file": "boltons/urlutils.py",
+   "line": 306,
+   "test_files": 2,
+   "result": "noticed"
+  }
+ ]
+}

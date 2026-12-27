@@ -11,6 +11,7 @@ found, what the library's maintainers know or answered, and what Testoor learned
 | | Library | Version | Language | Result |
 |---|---|---|---|---|
 | [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, kept in this record |
+| [002](campaigns/002-boltons/README.md) | boltons | commit d31d821 | Python | one defect found, three found again |
 
 ## How a campaign is run
 
@@ -19,15 +20,17 @@ not look. An AI agent does the study, Testoor judges every run, and a person con
 
 1. **Choose the library and read its rules.** Record its exact version, the address and the SHA-256 of the file
    downloaded, and its licence. Read how its maintainers want reports to be sent, and what they say about reports
-   prepared with AI tools.
+   prepared with AI tools. Count the reports that it received in the last two months.
 2. **Run its tests as they are**, plain and with Testoor. The two runs must agree before the study starts.
 3. **List the functions that no test runs.** Testoor draws the program as a graph, with one dot for each function, and
    records the functions that each test file ran.
 4. **Break each tested function on purpose**, one at a time, and run the tests that reach it. A function whose tests
    still pass is run by the tests and checked by none of them (`tools/planted.py`).
 5. **Study those places against the library's own documentation.** For each one the agent writes a short program that
-   shows what the library does, and compares it with what the documentation says.
-6. **Search the library's issues** for each finding, open and closed, and read its newest code.
+   shows what the library does, and compares it with what the documentation says. Where a class has a simpler
+   equivalent, a program compares the two over many short random series of steps.
+6. **Search the library's issues and pull requests** for each finding, open and closed, in their titles and their
+   texts, and read its newest code.
 7. **Write each finding** as a program of a few lines, with what was expected, what happened, and the sentence of the
    documentation it contradicts.
 

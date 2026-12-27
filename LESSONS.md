@@ -33,3 +33,31 @@ repository, and this page then names the version that carries it.
   before the campaign.
 - **A library of this quality gives few findings.** Its tests noticed every function broken on purpose. The next
   campaign looks for a library whose maintainers welcome reports, and where step 4 leaves functions unnoticed.
+
+## Campaign 002: boltons (27 December 2026, Testoor 3.7.2)
+
+**What worked**
+
+- **Every finding was in a function that no test runs.** The list of 223 such functions held the four defects.
+- **The examples of the documentation ran as tours**, beside the test files, and the counts agreed with pytest's.
+- **Breaking all 671 tested functions took 208 seconds**, with three copies of the library at work.
+- **Comparing a class with a simple model found three of the four defects**, in thousands of short random series of
+  steps.
+
+**What Testoor does next**
+
+| | What the campaign showed | What Testoor will do |
+|---|---|---|
+| 7 | The tours for the documentation's examples were added to the manifest by hand, one for each module. | Give `manifest` an option that adds them. |
+| 8 | The comparisons with a model were plain programs, outside Testoor's record. Testoor records a claim checked over many inputs for a program in Haro. | Let a Python test print the same record, so that such a comparison is a claim with its inputs and its seed. |
+| 9 | Two functions were reported as unnoticed for reasons of the system: a second form of the function for another system, and a destructor. | Set them apart in `planted.py`, with the reason. |
+| 10 | A function with one form for each system is one dot in the graph. | Keep one dot for each form, and say which one this system uses. |
+
+**What the method learned**
+
+- **Search the texts, not only the titles.** A search of titles missed two of the three known defects; the pull
+  requests that repair them name the method in their text.
+- **Count the reports a library receives before choosing it.** Boltons has about 100 open reports of two months. A new
+  report joins a long line, and most of what a study finds is already there.
+- **Study the newest code, not the last release.** The release of boltons was two months behind its code, and that code
+  had repaired dozens of defects.
