@@ -1,11 +1,18 @@
 {
  "functions_reached": 425,
- "tried": 375,
- "noticed": 371,
+ "tried": 425,
+ "noticed": 418,
  "unnoticed": 0,
- "not_planted": 4,
- "seconds": 424,
+ "not_planted": 7,
+ "seconds": 473,
  "rows": [
+  {
+   "id": "click.__getattr__",
+   "file": "src/click/__init__.py",
+   "line": 76,
+   "test_files": 42,
+   "result": "noticed"
+  },
   {
    "id": "click._compat._AtomicFile.__getattr__",
    "file": "src/click/_compat.py",
@@ -151,6 +158,13 @@
    "file": "src/click/_compat.py",
    "line": 495,
    "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._make_cached_stream_func",
+   "file": "src/click/_compat.py",
+   "line": 547,
+   "test_files": 43,
    "result": "noticed"
   },
   {
@@ -637,6 +651,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.Command.__init__",
+   "file": "src/click/core.py",
+   "line": 1036,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.Command.__repr__",
    "file": "src/click/core.py",
    "line": 1091,
@@ -707,6 +728,27 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.Command.get_help_option",
+   "file": "src/click/core.py",
+   "line": 1193,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.get_help_option_names",
+   "file": "src/click/core.py",
+   "line": 1178,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.get_params",
+   "file": "src/click/core.py",
+   "line": 1103,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.Command.get_short_help_str",
    "file": "src/click/core.py",
    "line": 1243,
@@ -767,6 +809,27 @@
    "file": "src/click/core.py",
    "line": 1080,
    "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.__enter__",
+   "file": "src/click/core.py",
+   "line": 553,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.__exit__",
+   "file": "src/click/core.py",
+   "line": 558,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.__init__",
+   "file": "src/click/core.py",
+   "line": 345,
+   "test_files": 24,
    "result": "noticed"
   },
   {
@@ -910,6 +973,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.Context.scope",
+   "file": "src/click/core.py",
+   "line": 573,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.Context.set_parameter_source",
    "file": "src/click/core.py",
    "line": 932,
@@ -1030,10 +1100,66 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.Option.__init__",
+   "file": "src/click/core.py",
+   "line": 2983,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option._infer_flag_kind",
+   "file": "src/click/core.py",
+   "line": 3082,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option._parse_decls",
+   "file": "src/click/core.py",
+   "line": 3264,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option._pick_type",
+   "file": "src/click/core.py",
+   "line": 3115,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option._resolve_lazy_default",
+   "file": "src/click/core.py",
+   "line": 3154,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option._validate",
+   "file": "src/click/core.py",
+   "line": 3178,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.add_to_parser",
+   "file": "src/click/core.py",
+   "line": 3325,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.Option.consume_value",
    "file": "src/click/core.py",
    "line": 3627,
    "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.flag_activation_value",
+   "file": "src/click/core.py",
+   "line": 3070,
+   "test_files": 23,
    "result": "noticed"
   },
   {
@@ -1072,6 +1198,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.Option.is_bool_flag",
+   "file": "src/click/core.py",
+   "line": 3061,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.Option.process_value",
    "file": "src/click/core.py",
    "line": 3683,
@@ -1104,6 +1237,13 @@
    "file": "src/click/core.py",
    "line": 3579,
    "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.__init__",
+   "file": "src/click/core.py",
+   "line": 2328,
+   "test_files": 24,
    "result": "noticed"
   },
   {
@@ -1219,6 +1359,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.__getattr__",
+   "file": "src/click/core.py",
+   "line": 3804,
+   "test_files": 43,
+   "result": "noticed"
+  },
+  {
    "id": "click.core._check_iter",
    "file": "src/click/core.py",
    "line": 2199,
@@ -1261,10 +1408,31 @@
    "result": "noticed"
   },
   {
+   "id": "click.core.augment_usage_errors",
+   "file": "src/click/core.py",
+   "line": 129,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
    "id": "click.core.batch",
    "file": "src/click/core.py",
    "line": 124,
    "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.iter_params_for_processing",
+   "file": "src/click/core.py",
+   "line": 147,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators._param_memo",
+   "file": "src/click/decorators.py",
+   "line": 314,
+   "test_files": 22,
    "result": "noticed"
   },
   {
@@ -1273,6 +1441,10 @@
    "line": 324,
    "test_files": 13,
    "result": "noticed"
+  },
+  {
+   "id": "click.decorators.command",
+   "result": "not planted"
   },
   {
    "id": "click.decorators.custom_version_option",
@@ -1286,10 +1458,24 @@
    "result": "not planted"
   },
   {
+   "id": "click.decorators.help_option",
+   "file": "src/click/decorators.py",
+   "line": 601,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.decorators.make_pass_decorator",
    "file": "src/click/decorators.py",
    "line": 51,
    "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.option",
+   "file": "src/click/decorators.py",
+   "line": 352,
+   "test_files": 22,
    "result": "noticed"
   },
   {
@@ -1339,6 +1525,13 @@
    "file": "src/click/exceptions.py",
    "line": 146,
    "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.ClickException.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 44,
+   "test_files": 22,
    "result": "noticed"
   },
   {
@@ -1587,6 +1780,31 @@
    "result": "noticed"
   },
   {
+   "id": "click.globals.get_current_context",
+   "result": "not planted"
+  },
+  {
+   "id": "click.globals.pop_context",
+   "file": "src/click/globals.py",
+   "line": 49,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.globals.push_context",
+   "file": "src/click/globals.py",
+   "line": 44,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.globals.resolve_color_default",
+   "file": "src/click/globals.py",
+   "line": 54,
+   "test_files": 27,
+   "result": "noticed"
+  },
+  {
    "id": "click.parser._Argument.__init__",
    "file": "src/click/parser.py",
    "line": 186,
@@ -1601,6 +1819,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.parser._Option.__init__",
+   "file": "src/click/parser.py",
+   "line": 128,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.parser._Option.process",
    "file": "src/click/parser.py",
    "line": 169,
@@ -1612,6 +1837,13 @@
    "file": "src/click/parser.py",
    "line": 166,
    "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser.__init__",
+   "file": "src/click/parser.py",
+   "line": 241,
+   "test_files": 22,
    "result": "noticed"
   },
   {
@@ -1636,6 +1868,20 @@
    "result": "noticed"
   },
   {
+   "id": "click.parser._OptionParser._process_args_for_args",
+   "file": "src/click/parser.py",
+   "line": 316,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser._process_args_for_options",
+   "file": "src/click/parser.py",
+   "line": 327,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
    "id": "click.parser._OptionParser._process_opts",
    "file": "src/click/parser.py",
    "line": 470,
@@ -1647,6 +1893,55 @@
    "file": "src/click/parser.py",
    "line": 290,
    "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser.add_option",
+   "file": "src/click/parser.py",
+   "line": 265,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser.parse_args",
+   "file": "src/click/parser.py",
+   "line": 298,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._ParsingState.__init__",
+   "file": "src/click/parser.py",
+   "line": 217,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser.__getattr__",
+   "file": "src/click/parser.py",
+   "line": 503,
+   "test_files": 43,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._normalize_opt",
+   "file": "src/click/parser.py",
+   "line": 120,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._split_opt",
+   "file": "src/click/parser.py",
+   "line": 111,
+   "test_files": 24,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._unpack_args",
+   "file": "src/click/parser.py",
+   "line": 51,
+   "test_files": 21,
    "result": "noticed"
   },
   {
@@ -1955,6 +2250,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.testing.CliRunner.__init__",
+   "file": "src/click/testing.py",
+   "line": 359,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
    "id": "click.testing.CliRunner.get_default_prog_name",
    "file": "src/click/testing.py",
    "line": 381,
@@ -2106,6 +2408,20 @@
    "file": "src/click/testing.py",
    "line": 211,
    "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.BoolParamType.convert",
+   "file": "src/click/types.py",
+   "line": 870,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.BoolParamType.str_to_bool",
+   "file": "src/click/types.py",
+   "line": 856,
+   "test_files": 21,
    "result": "noticed"
   },
   {
@@ -2291,6 +2607,13 @@
    "result": "noticed"
   },
   {
+   "id": "click.types.ParamType.__call__",
+   "file": "src/click/types.py",
+   "line": 144,
+   "test_files": 22,
+   "result": "noticed"
+  },
+  {
    "id": "click.types.ParamType.fail",
    "file": "src/click/types.py",
    "line": 215,
@@ -2459,11 +2782,22 @@
    "result": "noticed"
   },
   {
+   "id": "click.types._guess_type",
+   "file": "src/click/types.py",
+   "line": 1311,
+   "test_files": 25,
+   "result": "noticed"
+  },
+  {
    "id": "click.types._is_file_like",
    "file": "src/click/types.py",
    "line": 1046,
    "test_files": 7,
    "result": "noticed"
+  },
+  {
+   "id": "click.types.convert_type",
+   "result": "not planted"
   },
   {
    "id": "click.utils._KeepOpenFile.__enter__",
@@ -2554,6 +2888,13 @@
    "file": "src/click/utils.py",
    "line": 153,
    "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils.__getattr__",
+   "file": "src/click/utils.py",
+   "line": 657,
+   "test_files": 43,
    "result": "noticed"
   },
   {

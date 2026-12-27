@@ -11,7 +11,7 @@ repository, and this page then names the version that carries it.
   defect was one method away. On a library as well tested as click, this list is the shortest way to a place that
   nobody looked at.
 - **Click's 43 test files ran as tours with no change to them**, and Testoor's counts agreed with pytest's.
-- **Breaking 375 functions on purpose took 7 minutes**, because each change runs only the test files that reach the
+- **Breaking 418 functions on purpose took 8 minutes**, because each change runs only the test files that reach the
   function, which Testoor's record of the run names.
 
 **What Testoor does next** (lesson 6 comes from choosing the second library)
@@ -22,7 +22,7 @@ repository, and this page then names the version that carries it.
 | 2 | The list of functions that no test runs mixed three kinds: code for another system, code of tests skipped here, and code with no test anywhere. Only the third matters. | Say, for each such function, whether a skipped test or a test for another system names it. |
 | 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | Print the first line of the error under the claim. |
 | 4 | Click's tests read click's installed version, which a source folder does not have. | Say in the plug-in's guide how to run the tests of a library from its source folder. |
-| 5 | `tools/planted.py` stops at its time limit and starts again from the first function. | Let it continue from its last record. |
+| 5 | `tools/planted.py` stopped at its time limit and started again from the first function. | Done in this repository: it continues from its last record. |
 | 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | Accept a single file after `--src`. |
 
 **What the method learned**

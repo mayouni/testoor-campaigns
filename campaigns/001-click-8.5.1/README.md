@@ -41,8 +41,8 @@ and others belong to tests that click skips on Windows. Among the rest, one grou
 `CommandCollection`, a class of click's public interface, are run by no test at all.
 
 **3. Each tested function broken on purpose.** `tools/planted.py` put an error at the start of a function, ran the test
-files that reach it, and took the error out again. In 7 minutes it tried 375 of the 425 functions: 371 times a test
-failed, as it should, and 4 functions that Python declares with several signatures were left alone. No function was run by the tests and checked by none
+files that reach it, and took the error out again. In 8 minutes it tried the 425 functions: 418 times a test
+failed, as it should, and 7 functions that Python declares with several signatures were left alone. No function was run by the tests and checked by none
 (`records/planted.json`). Click's tests notice a broken function.
 
 **4. The places of step 2, studied against click's documentation.** This step found the defect.
