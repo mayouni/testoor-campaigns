@@ -82,7 +82,7 @@ repository, and this page then names the version that carries it.
 
 **What the method learned**
 
-- **The list of functions that no test runs is one way of two.** It found the defects of campaigns 001 and 002. Here it was
+- **The list of functions that no test runs is one way of two.** It led to the defects of campaigns 001 and 002. Here it was
   almost empty, and the defect was in a function that many tests run.
 - **A test that runs a function does not try its combinations.** The defect needed three things at once: a line break, two
   indents of different widths, and a full line. Random options met them 641 times in 300,000.
