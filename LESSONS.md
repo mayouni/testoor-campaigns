@@ -23,7 +23,7 @@ repository, and this page then names the version that carries it.
 | 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | **Done** in pytest-testoor 0.6.0 (27 December 2026): the claim ends with the line and the error. |
 | 4 | Click's tests read click's installed version, which a source folder does not have. | **Done** in pytest-testoor 0.6.0 (27 December 2026): the guide has the section, tried on click in a new environment. |
 | 5 | `tools/planted.py` stopped at its time limit and started again from the first function. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate --out` goes on from its last record. |
-| 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | Accept a single file after `--src`. |
+| 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | **Done** in pytest-testoor 0.7.0 (27 December 2026): `--src` takes a file. |
 
 **What the method learned**
 
@@ -51,7 +51,7 @@ repository, and this page then names the version that carries it.
 | 7 | The tours for the documentation's examples were added to the manifest by hand, one for each module. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `manifest --doctest-modules`. |
 | 8 | The comparisons with a model were plain programs, outside Testoor's record. Testoor records a claim checked over many inputs for a program in Haro. | **Done** in pytest-testoor 0.5.0 (27 December 2026): `testoor_inputs.for_all`, one claim with its inputs and its seed. |
 | 9 | Two functions were reported as unnoticed for reasons of the system: a second form of the function for another system, and a destructor. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate` gives an error to every form of the function, and gives the reason when it cannot judge. |
-| 10 | A function with one form for each system is one dot in the graph. | Keep one dot for each form, and say which one this system uses. |
+| 10 | A function with one form for each system is one dot in the graph. | **Done** in pytest-testoor 0.7.0 (27 December 2026): `kit.system`, then `kit.system#2`, and `untested` says which one this system uses. |
 
 **What the method learned**
 
@@ -77,7 +77,7 @@ repository, and this page then names the version that carries it.
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
 | 11 | Breaking each function of a Rust program needed a private copy of cargo-testoor, with one more line in the mark. | **Done** in cargo-testoor 0.2.0 (27 December 2026): `cargo testoor mutate`. |
-| 12 | cargo runs 61 examples of the documentation, and the tours leave them out. | Say so in the manifest's output, with their number. |
+| 12 | cargo runs 61 examples of the documentation, and the tours leave them out. | **Done** in cargo-testoor 0.4.0 (27 December 2026): the manifest says how many. On textwrap it counts 61, as cargo does. |
 | 13 | The rules and the random inputs were a program of 100 lines, outside Testoor's record: lesson 8 again, now in Rust. | **Done** (27 December 2026): the crate `testoor-inputs`, and `for_all` in Python, with the inputs of Testoor's core. |
 
 **What the method learned**
@@ -103,8 +103,8 @@ repository, and this page then names the version that carries it.
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
 | 14 | A control character in a test's text goes as it is into the JSON record, and other programs cannot read the record. | **Done** in Testoor 3.7.3 (27 December 2026), for control characters and for text that is not UTF-8. |
-| 15 | A `;` cannot be one of a rule's letters or options, since it separates the values. | Give it a written form. |
-| 16 | A tree, here a document, is made from a list of steps, and each campaign that needs one writes that again. | Show it in the guide, as a recipe. |
+| 15 | A `;` cannot be one of a rule's letters or options, since it separates the values. | **Done**, 27 December 2026, in Python, in Rust and in the core: a `;` between the quotes is a letter. An option of `one` cannot hold one. |
+| 16 | A tree, here a document, is made from a list of steps, and each campaign that needs one writes that again. | **Done**, 27 December 2026: the guide has the recipe, and the test it shows is one that Testoor's own checks run. |
 
 **What the method learned**
 
