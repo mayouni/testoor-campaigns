@@ -1,0 +1,52 @@
+# Testoor campaigns
+
+A **campaign** is one study of a known library with [Testoor](https://github.com/mayouni/testoor), Softanza's testing
+framework. Its aim is to find a defect that the library's own tests do not show, and to learn what Testoor needs next.
+
+Each campaign has a folder of its own, with the library's exact version, the commands to run the study again, what was
+found, what the library's maintainers know or answered, and what Testoor learned.
+
+## The campaigns
+
+| | Library | Version | Language | Result |
+|---|---|---|---|---|
+| [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, kept in this record |
+
+## How a campaign is run
+
+A library's own tests pass every day, so running them again finds nothing new. A campaign looks where those tests do
+not look. An AI agent does the study, Testoor judges every run, and a person confirms each finding.
+
+1. **Choose the library and read its rules.** Record its exact version, the address and the SHA-256 of the file
+   downloaded, and its licence. Read how its maintainers want reports to be sent, and what they say about reports
+   prepared with AI tools.
+2. **Run its tests as they are**, plain and with Testoor. The two runs must agree before the study starts.
+3. **List the functions that no test runs.** Testoor draws the program as a graph, with one dot for each function, and
+   records the functions that each test file ran.
+4. **Break each tested function on purpose**, one at a time, and run the tests that reach it. A function whose tests
+   still pass is run by the tests and checked by none of them (`tools/planted.py`).
+5. **Study those places against the library's own documentation.** For each one the agent writes a short program that
+   shows what the library does, and compares it with what the documentation says.
+6. **Search the library's issues** for each finding, open and closed, and read its newest code.
+7. **Write each finding** as a program of a few lines, with what was expected, what happened, and the sentence of the
+   documentation it contradicts.
+
+## Four rules
+
+1. A finding is reported only when a program of a few lines reproduces it, and the library's own documentation says
+   otherwise.
+2. The author approves each report before it is sent, and sends it in the way the library's maintainers ask for.
+3. A security problem goes to the maintainers in private, and is published here once it is repaired.
+4. A defect counts as found when the library's maintainers confirm it.
+
+## What Testoor learns
+
+[LESSONS.md](LESSONS.md) lists what each campaign showed about Testoor itself: what worked, and what Testoor will do
+next because of it.
+
+## Licence
+
+The text and the tools of this repository are under the MIT licence: see `LICENSE`. Each library studied stays under its
+own licence, and its code is downloaded for the study, never copied here.
+
+Testoor is a [Softanza](https://mayouni.github.io/stzsite/) project. © 2020–2026 Mansour Ayouni.

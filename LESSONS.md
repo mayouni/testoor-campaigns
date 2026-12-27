@@ -1,0 +1,34 @@
+# What Testoor learned from its campaigns
+
+Each campaign ends with what it showed about Testoor itself. A lesson that asks for a change is made in Testoor's own
+repository, and this page then names the version that carries it.
+
+## Campaign 001: click 8.5.1 (27 December 2026, Testoor 3.7.2)
+
+**What worked**
+
+- **The list of functions that no test runs found the defect.** It pointed at a public class with no test, and the
+  defect was one method away. On a library as well tested as click, this list is the shortest way to a place that
+  nobody looked at.
+- **Click's 43 test files ran as tours with no change to them**, and Testoor's counts agreed with pytest's.
+- **Breaking 375 functions on purpose took 7 minutes**, because each change runs only the test files that reach the
+  function, which Testoor's record of the run names.
+
+**What Testoor does next**
+
+| | What the campaign showed | What Testoor will do |
+|---|---|---|
+| 1 | Breaking each function on purpose is a tool of this repository, `tools/planted.py`. Testoor has it for programs in Haro. | Give the same command for a Python program, from the record of a run. |
+| 2 | The list of functions that no test runs mixed three kinds: code for another system, code of tests skipped here, and code with no test anywhere. Only the third matters. | Say, for each such function, whether a skipped test or a test for another system names it. |
+| 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | Print the first line of the error under the claim. |
+| 4 | Click's tests read click's installed version, which a source folder does not have. | Say in the plug-in's guide how to run the tests of a library from its source folder. |
+| 5 | `tools/planted.py` stops at its time limit and starts again from the first function. | Let it continue from its last record. |
+
+**What the method learned**
+
+- **Read the library's rule on AI before choosing it.** Click's maintainers refuse reports prepared with AI tools. The
+  study was still worth making, for the lessons above, and the finding stays in our record.
+- **Search the issues before believing a finding is new.** One of the two defects was known and declined seven weeks
+  before the campaign.
+- **A library of this quality gives few findings.** Its tests noticed every function broken on purpose. The next
+  campaign looks for a library whose maintainers welcome reports, and where step 4 leaves functions unnoticed.

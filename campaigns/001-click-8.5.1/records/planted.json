@@ -1,0 +1,2623 @@
+{
+ "functions_reached": 425,
+ "tried": 375,
+ "noticed": 371,
+ "unnoticed": 0,
+ "not_planted": 4,
+ "seconds": 424,
+ "rows": [
+  {
+   "id": "click._compat._AtomicFile.__getattr__",
+   "file": "src/click/_compat.py",
+   "line": 473,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._AtomicFile.__init__",
+   "file": "src/click/_compat.py",
+   "line": 456,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._AtomicFile.close",
+   "file": "src/click/_compat.py",
+   "line": 466,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._FixupStream.__getattr__",
+   "file": "src/click/_compat.py",
+   "line": 105,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._FixupStream.__init__",
+   "file": "src/click/_compat.py",
+   "line": 95,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._FixupStream.readable",
+   "file": "src/click/_compat.py",
+   "line": 116,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._FixupStream.seekable",
+   "file": "src/click/_compat.py",
+   "line": 143,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._FixupStream.writable",
+   "file": "src/click/_compat.py",
+   "line": 128,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._NonClosingTextIOWrapper.__del__",
+   "file": "src/click/_compat.py",
+   "line": 74,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._NonClosingTextIOWrapper.__init__",
+   "file": "src/click/_compat.py",
+   "line": 60,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._find_binary_reader",
+   "file": "src/click/_compat.py",
+   "line": 176,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._find_binary_writer",
+   "file": "src/click/_compat.py",
+   "line": 194,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._force_correct_text_reader",
+   "file": "src/click/_compat.py",
+   "line": 287,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._force_correct_text_stream",
+   "file": "src/click/_compat.py",
+   "line": 241,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._force_correct_text_writer",
+   "file": "src/click/_compat.py",
+   "line": 303,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._get_argv_encoding",
+   "file": "src/click/_compat.py",
+   "line": 520,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._is_binary_reader",
+   "file": "src/click/_compat.py",
+   "line": 154,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._is_binary_writer",
+   "file": "src/click/_compat.py",
+   "line": 163,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._is_compat_stream_attr",
+   "file": "src/click/_compat.py",
+   "line": 221,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._is_compatible_text_stream",
+   "file": "src/click/_compat.py",
+   "line": 230,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._is_jupyter_kernel_output",
+   "file": "src/click/_compat.py",
+   "line": 495,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._make_text_stream",
+   "file": "src/click/_compat.py",
+   "line": 22,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._stream_is_misconfigured",
+   "file": "src/click/_compat.py",
+   "line": 212,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat._wrap_io_open",
+   "file": "src/click/_compat.py",
+   "line": 361,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_best_encoding",
+   "file": "src/click/_compat.py",
+   "line": 51,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_binary_stdin",
+   "file": "src/click/_compat.py",
+   "line": 319,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_binary_stdout",
+   "file": "src/click/_compat.py",
+   "line": 326,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_text_stderr",
+   "file": "src/click/_compat.py",
+   "line": 354,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_text_stdin",
+   "file": "src/click/_compat.py",
+   "line": 340,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.get_text_stdout",
+   "file": "src/click/_compat.py",
+   "line": 347,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.is_ascii_encoding",
+   "file": "src/click/_compat.py",
+   "line": 43,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.isatty",
+   "file": "src/click/_compat.py",
+   "line": 540,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.open_stream",
+   "file": "src/click/_compat.py",
+   "line": 374,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.should_strip_ansi",
+   "file": "src/click/_compat.py",
+   "line": 502,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.strip_ansi",
+   "file": "src/click/_compat.py",
+   "line": 491,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click._compat.term_len",
+   "file": "src/click/_compat.py",
+   "line": 536,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.Editor.__init__",
+   "file": "src/click/_termui_impl.py",
+   "line": 682,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.Editor.edit_files",
+   "file": "src/click/_termui_impl.py",
+   "line": 711,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.Editor.get_editor",
+   "file": "src/click/_termui_impl.py",
+   "line": 694,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.__enter__",
+   "file": "src/click/_termui_impl.py",
+   "line": 115,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.__exit__",
+   "file": "src/click/_termui_impl.py",
+   "line": 120,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.__init__",
+   "file": "src/click/_termui_impl.py",
+   "line": 44,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.__iter__",
+   "file": "src/click/_termui_impl.py",
+   "line": 128,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.__next__",
+   "file": "src/click/_termui_impl.py",
+   "line": 134,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.eta",
+   "file": "src/click/_termui_impl.py",
+   "line": 169,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.finish",
+   "file": "src/click/_termui_impl.py",
+   "line": 344,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.format_bar",
+   "file": "src/click/_termui_impl.py",
+   "line": 204,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.format_eta",
+   "file": "src/click/_termui_impl.py",
+   "line": 174,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.format_pct",
+   "file": "src/click/_termui_impl.py",
+   "line": 201,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.format_pos",
+   "file": "src/click/_termui_impl.py",
+   "line": 195,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.format_progress_line",
+   "file": "src/click/_termui_impl.py",
+   "line": 223,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.generator",
+   "file": "src/click/_termui_impl.py",
+   "line": 349,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.make_step",
+   "file": "src/click/_termui_impl.py",
+   "line": 296,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.pct",
+   "file": "src/click/_termui_impl.py",
+   "line": 157,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.render_finish",
+   "file": "src/click/_termui_impl.py",
+   "line": 142,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.render_progress",
+   "file": "src/click/_termui_impl.py",
+   "line": 250,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.time_per_iteration",
+   "file": "src/click/_termui_impl.py",
+   "line": 163,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.ProgressBar.update",
+   "file": "src/click/_termui_impl.py",
+   "line": 318,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._PagerWriter.__init__",
+   "file": "src/click/_termui_impl.py",
+   "line": 397,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._PagerWriter.close",
+   "file": "src/click/_termui_impl.py",
+   "line": 414,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._PagerWriter.flush",
+   "file": "src/click/_termui_impl.py",
+   "line": 411,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._PagerWriter.write",
+   "file": "src/click/_termui_impl.py",
+   "line": 401,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._less_uses_raw_mode",
+   "file": "src/click/_termui_impl.py",
+   "line": 518,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._nullpager",
+   "file": "src/click/_termui_impl.py",
+   "line": 669,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._pager_contextmanager",
+   "file": "src/click/_termui_impl.py",
+   "line": 449,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._pipepager",
+   "file": "src/click/_termui_impl.py",
+   "line": 547,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._resolve_pager_command",
+   "file": "src/click/_termui_impl.py",
+   "line": 423,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._tempfilepager",
+   "file": "src/click/_termui_impl.py",
+   "line": 634,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl._translate_ch_to_exc",
+   "file": "src/click/_termui_impl.py",
+   "line": 867,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.get_pager_file",
+   "file": "src/click/_termui_impl.py",
+   "line": 495,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._termui_impl.getchar",
+   "file": "src/click/_termui_impl.py",
+   "line": 885,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._textwrap.TextWrapper._handle_long_word",
+   "file": "src/click/_textwrap.py",
+   "line": 48,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._textwrap.TextWrapper._wrap_chunks",
+   "file": "src/click/_textwrap.py",
+   "line": 66,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click._textwrap.TextWrapper.extra_indent",
+   "file": "src/click/_textwrap.py",
+   "line": 165,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click._textwrap.TextWrapper.indent_only",
+   "file": "src/click/_textwrap.py",
+   "line": 177,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._textwrap._truncate_visible",
+   "file": "src/click/_textwrap.py",
+   "line": 11,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._utils.Sentinel.__copy__",
+   "file": "src/click/_utils.py",
+   "line": 21,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._utils.Sentinel.__deepcopy__",
+   "file": "src/click/_utils.py",
+   "line": 24,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._utils.Sentinel.__reduce_ex__",
+   "file": "src/click/_utils.py",
+   "line": 27,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click._utils.Sentinel.__repr__",
+   "file": "src/click/_utils.py",
+   "line": 18,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click._winconsole._get_windows_console_stream",
+   "file": "src/click/_winconsole.py",
+   "line": 272,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click._winconsole._is_console",
+   "file": "src/click/_winconsole.py",
+   "line": 259,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.__init__",
+   "file": "src/click/core.py",
+   "line": 3713,
+   "test_files": 15,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument._parse_decls",
+   "file": "src/click/core.py",
+   "line": 3760,
+   "test_files": 15,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.add_to_parser",
+   "file": "src/click/core.py",
+   "line": 3800,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.get_error_hint",
+   "file": "src/click/core.py",
+   "line": 3795,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.get_help_record",
+   "file": "src/click/core.py",
+   "line": 3782,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.get_usage_pieces",
+   "file": "src/click/core.py",
+   "line": 3779,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.human_readable_name",
+   "file": "src/click/core.py",
+   "line": 3736,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Argument.make_metavar",
+   "file": "src/click/core.py",
+   "line": 3741,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.__repr__",
+   "file": "src/click/core.py",
+   "line": 1091,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command._main_shell_completion",
+   "file": "src/click/core.py",
+   "line": 1619,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.collect_usage_pieces",
+   "file": "src/click/core.py",
+   "line": 1167,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_arguments",
+   "file": "src/click/core.py",
+   "line": 1308,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_epilog",
+   "file": "src/click/core.py",
+   "line": 1321,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_help",
+   "file": "src/click/core.py",
+   "line": 1259,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_help_text",
+   "file": "src/click/core.py",
+   "line": 1278,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_options",
+   "file": "src/click/core.py",
+   "line": 1296,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.format_usage",
+   "file": "src/click/core.py",
+   "line": 1159,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.get_help",
+   "file": "src/click/core.py",
+   "line": 1234,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.get_short_help_str",
+   "file": "src/click/core.py",
+   "line": 1243,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.get_usage",
+   "file": "src/click/core.py",
+   "line": 1094,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.invoke",
+   "file": "src/click/core.py",
+   "line": 1400,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.main",
+   "file": "src/click/core.py",
+   "line": 1464,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.make_context",
+   "file": "src/click/core.py",
+   "line": 1330,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.make_parser",
+   "file": "src/click/core.py",
+   "line": 1227,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.parse_args",
+   "file": "src/click/core.py",
+   "line": 1367,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.shell_complete",
+   "file": "src/click/core.py",
+   "line": 1416,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Command.to_info_dict",
+   "file": "src/click/core.py",
+   "line": 1080,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context._close_with_exception_info",
+   "file": "src/click/core.py",
+   "line": 700,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context._default_map_has",
+   "file": "src/click/core.py",
+   "line": 765,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context._make_sub_context",
+   "file": "src/click/core.py",
+   "line": 845,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.call_on_close",
+   "file": "src/click/core.py",
+   "line": 681,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.close",
+   "file": "src/click/core.py",
+   "line": 693,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.command_path",
+   "file": "src/click/core.py",
+   "line": 719,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.ensure_object",
+   "file": "src/click/core.py",
+   "line": 756,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.exit",
+   "file": "src/click/core.py",
+   "line": 823,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.fail",
+   "file": "src/click/core.py",
+   "line": 811,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.find_object",
+   "file": "src/click/core.py",
+   "line": 744,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.find_root",
+   "file": "src/click/core.py",
+   "line": 737,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.forward",
+   "file": "src/click/core.py",
+   "line": 913,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.get_help",
+   "file": "src/click/core.py",
+   "line": 839,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.get_parameter_source",
+   "file": "src/click/core.py",
+   "line": 941,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.get_usage",
+   "file": "src/click/core.py",
+   "line": 833,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.invoke",
+   "file": "src/click/core.py",
+   "line": 854,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.lookup_default",
+   "file": "src/click/core.py",
+   "line": 780,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.make_formatter",
+   "file": "src/click/core.py",
+   "line": 638,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.meta",
+   "file": "src/click/core.py",
+   "line": 611,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.protected_args",
+   "file": "src/click/core.py",
+   "line": 521,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.set_parameter_source",
+   "file": "src/click/core.py",
+   "line": 932,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.to_info_dict",
+   "file": "src/click/core.py",
+   "line": 532,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Context.with_resource",
+   "file": "src/click/core.py",
+   "line": 652,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.__init__",
+   "file": "src/click/core.py",
+   "line": 1730,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.add_command",
+   "file": "src/click/core.py",
+   "line": 1803,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.collect_usage_pieces",
+   "file": "src/click/core.py",
+   "line": 1969,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.command",
+   "result": "not planted"
+  },
+  {
+   "id": "click.core.Group.format_commands",
+   "file": "src/click/core.py",
+   "line": 1978,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.format_options",
+   "file": "src/click/core.py",
+   "line": 1974,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.get_command",
+   "file": "src/click/core.py",
+   "line": 1959,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.group",
+   "result": "not planted"
+  },
+  {
+   "id": "click.core.Group.invoke",
+   "file": "src/click/core.py",
+   "line": 2020,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.list_commands",
+   "file": "src/click/core.py",
+   "line": 1965,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.parse_args",
+   "file": "src/click/core.py",
+   "line": 2006,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.resolve_command",
+   "file": "src/click/core.py",
+   "line": 2088,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.result_callback",
+   "file": "src/click/core.py",
+   "line": 1914,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.shell_complete",
+   "file": "src/click/core.py",
+   "line": 2114,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Group.to_info_dict",
+   "file": "src/click/core.py",
+   "line": 1785,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.consume_value",
+   "file": "src/click/core.py",
+   "line": 3627,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.get_default",
+   "file": "src/click/core.py",
+   "line": 3222,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.get_error_hint",
+   "file": "src/click/core.py",
+   "line": 3254,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.get_help_extra",
+   "file": "src/click/core.py",
+   "line": 3423,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.get_help_record",
+   "file": "src/click/core.py",
+   "line": 3398,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.get_help_spec",
+   "file": "src/click/core.py",
+   "line": 3367,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.process_value",
+   "file": "src/click/core.py",
+   "line": 3683,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.prompt_for_value",
+   "file": "src/click/core.py",
+   "line": 3506,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.resolve_envvar_value",
+   "file": "src/click/core.py",
+   "line": 3555,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.to_info_dict",
+   "file": "src/click/core.py",
+   "line": 3200,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Option.value_from_envvar",
+   "file": "src/click/core.py",
+   "line": 3579,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.__repr__",
+   "file": "src/click/core.py",
+   "line": 2443,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter._hide_unset",
+   "file": "src/click/core.py",
+   "line": 2410,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.consume_value",
+   "file": "src/click/core.py",
+   "line": 2518,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.get_default",
+   "file": "src/click/core.py",
+   "line": 2473,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.get_error_hint",
+   "file": "src/click/core.py",
+   "line": 2857,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.get_usage_pieces",
+   "file": "src/click/core.py",
+   "line": 2854,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.handle_parse_result",
+   "file": "src/click/core.py",
+   "line": 2763,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.human_readable_name",
+   "file": "src/click/core.py",
+   "line": 2452,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.make_metavar",
+   "file": "src/click/core.py",
+   "line": 2458,
+   "test_files": 8,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.process_value",
+   "file": "src/click/core.py",
+   "line": 2640,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.resolve_envvar_value",
+   "file": "src/click/core.py",
+   "line": 2702,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.shell_complete",
+   "file": "src/click/core.py",
+   "line": 2867,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.to_info_dict",
+   "file": "src/click/core.py",
+   "line": 2417,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.type_cast_value",
+   "file": "src/click/core.py",
+   "line": 2566,
+   "test_files": 21,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.value_from_envvar",
+   "file": "src/click/core.py",
+   "line": 2747,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.Parameter.value_is_missing",
+   "file": "src/click/core.py",
+   "line": 2622,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._check_iter",
+   "file": "src/click/core.py",
+   "line": 2199,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._check_nested_chain",
+   "file": "src/click/core.py",
+   "line": 82,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._complete_visible_commands",
+   "file": "src/click/core.py",
+   "line": 63,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._echo_aborted",
+   "file": "src/click/core.py",
+   "line": 102,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._format_deprecated_label",
+   "file": "src/click/core.py",
+   "line": 107,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core._format_deprecated_suffix",
+   "file": "src/click/core.py",
+   "line": 115,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.core.batch",
+   "file": "src/click/core.py",
+   "line": 124,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.argument",
+   "file": "src/click/decorators.py",
+   "line": 324,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.custom_version_option",
+   "file": "src/click/decorators.py",
+   "line": 559,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.group",
+   "result": "not planted"
+  },
+  {
+   "id": "click.decorators.make_pass_decorator",
+   "file": "src/click/decorators.py",
+   "line": 51,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.pass_context",
+   "file": "src/click/decorators.py",
+   "line": 28,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.pass_meta_key",
+   "file": "src/click/decorators.py",
+   "line": 100,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.pass_obj",
+   "file": "src/click/decorators.py",
+   "line": 39,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.decorators.version_option",
+   "file": "src/click/decorators.py",
+   "line": 421,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.BadOptionUsage.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 316,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.BadParameter.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 135,
+   "test_files": 14,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.BadParameter.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 146,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.ClickException.__str__",
+   "file": "src/click/exceptions.py",
+   "line": 54,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.ClickException.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 51,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.ClickException.show",
+   "file": "src/click/exceptions.py",
+   "line": 57,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.Exit.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 377,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.FileError.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 348,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.FileError.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 356,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.MissingParameter.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 173,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.MissingParameter.__str__",
+   "file": "src/click/exceptions.py",
+   "line": 224,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.MissingParameter.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 184,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoArgsIsHelpError.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 335,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoArgsIsHelpError.show",
+   "file": "src/click/exceptions.py",
+   "line": 338,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoSuchCommand.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 277,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoSuchCommand.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 298,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoSuchOption.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 241,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.NoSuchOption.format_message",
+   "file": "src/click/exceptions.py",
+   "line": 262,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.UsageError.__init__",
+   "file": "src/click/exceptions.py",
+   "line": 82,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions.UsageError.show",
+   "file": "src/click/exceptions.py",
+   "line": 87,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions._format_possibilities",
+   "file": "src/click/exceptions.py",
+   "line": 26,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.exceptions._join_param_hints",
+   "file": "src/click/exceptions.py",
+   "line": 19,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.__init__",
+   "file": "src/click/formatting.py",
+   "line": 127,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.dedent",
+   "file": "src/click/formatting.py",
+   "line": 154,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.getvalue",
+   "file": "src/click/formatting.py",
+   "line": 297,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.indent",
+   "file": "src/click/formatting.py",
+   "line": 150,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.indentation",
+   "file": "src/click/formatting.py",
+   "line": 289,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.section",
+   "file": "src/click/formatting.py",
+   "line": 274,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write",
+   "file": "src/click/formatting.py",
+   "line": 146,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write_dl",
+   "file": "src/click/formatting.py",
+   "line": 229,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write_heading",
+   "file": "src/click/formatting.py",
+   "line": 204,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write_paragraph",
+   "file": "src/click/formatting.py",
+   "line": 208,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write_text",
+   "file": "src/click/formatting.py",
+   "line": 213,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.HelpFormatter.write_usage",
+   "file": "src/click/formatting.py",
+   "line": 158,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.iter_rows",
+   "file": "src/click/formatting.py",
+   "line": 24,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.join_options",
+   "file": "src/click/formatting.py",
+   "line": 302,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.measure_table",
+   "file": "src/click/formatting.py",
+   "line": 14,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.formatting.wrap_text",
+   "file": "src/click/formatting.py",
+   "line": 31,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._Argument.__init__",
+   "file": "src/click/parser.py",
+   "line": 186,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._Argument.process",
+   "file": "src/click/parser.py",
+   "line": 191,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._Option.process",
+   "file": "src/click/parser.py",
+   "line": 169,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._Option.takes_value",
+   "file": "src/click/parser.py",
+   "line": 166,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser._get_value_from_state",
+   "file": "src/click/parser.py",
+   "line": 430,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser._match_long_opt",
+   "file": "src/click/parser.py",
+   "line": 363,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser._match_short_opt",
+   "file": "src/click/parser.py",
+   "line": 390,
+   "test_files": 10,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser._process_opts",
+   "file": "src/click/parser.py",
+   "line": 470,
+   "test_files": 12,
+   "result": "noticed"
+  },
+  {
+   "id": "click.parser._OptionParser.add_argument",
+   "file": "src/click/parser.py",
+   "line": 290,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.BashComplete.format_completion",
+   "file": "src/click/shell_completion.py",
+   "line": 443,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.BashComplete.get_completion_args",
+   "file": "src/click/shell_completion.py",
+   "line": 431,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.BashComplete.source",
+   "file": "src/click/shell_completion.py",
+   "line": 427,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.CompletionItem.__getattr__",
+   "file": "src/click/shell_completion.py",
+   "line": 100,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.CompletionItem.__init__",
+   "file": "src/click/shell_completion.py",
+   "line": 88,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.FishComplete.format_completion",
+   "file": "src/click/shell_completion.py",
+   "line": 499,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.FishComplete.get_completion_args",
+   "file": "src/click/shell_completion.py",
+   "line": 485,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.PowerShellComplete.format_completion",
+   "file": "src/click/shell_completion.py",
+   "line": 537,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.PowerShellComplete.get_completion_args",
+   "file": "src/click/shell_completion.py",
+   "line": 525,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.__init__",
+   "file": "src/click/shell_completion.py",
+   "line": 306,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.complete",
+   "file": "src/click/shell_completion.py",
+   "line": 375,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.func_name",
+   "file": "src/click/shell_completion.py",
+   "line": 319,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.get_completions",
+   "file": "src/click/shell_completion.py",
+   "line": 353,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.source",
+   "file": "src/click/shell_completion.py",
+   "line": 338,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ShellComplete.source_vars",
+   "file": "src/click/shell_completion.py",
+   "line": 326,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ZshComplete.format_completion",
+   "file": "src/click/shell_completion.py",
+   "line": 465,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.ZshComplete.get_completion_args",
+   "file": "src/click/shell_completion.py",
+   "line": 453,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion._is_incomplete_argument",
+   "file": "src/click/shell_completion.py",
+   "line": 634,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion._is_incomplete_option",
+   "file": "src/click/shell_completion.py",
+   "line": 666,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion._resolve_context",
+   "file": "src/click/shell_completion.py",
+   "line": 691,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion._resolve_incomplete",
+   "file": "src/click/shell_completion.py",
+   "line": 752,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion._start_of_option",
+   "file": "src/click/shell_completion.py",
+   "line": 657,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.add_completion_class",
+   "file": "src/click/shell_completion.py",
+   "line": 560,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.get_completion_class",
+   "result": "not planted"
+  },
+  {
+   "id": "click.shell_completion.shell_complete",
+   "file": "src/click/shell_completion.py",
+   "line": 19,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.shell_completion.split_arg_string",
+   "file": "src/click/shell_completion.py",
+   "line": 598,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui._build_prompt",
+   "file": "src/click/termui.py",
+   "line": 108,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui._format_default",
+   "file": "src/click/termui.py",
+   "line": 128,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui._interpret_color",
+   "file": "src/click/termui.py",
+   "line": 616,
+   "test_files": 8,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui._mask_hidden_input",
+   "file": "src/click/termui.py",
+   "line": 61,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui._readline_prompt",
+   "file": "src/click/termui.py",
+   "line": 85,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.confirm",
+   "file": "src/click/termui.py",
+   "line": 289,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.echo_via_pager",
+   "file": "src/click/termui.py",
+   "line": 367,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.get_pager_file",
+   "file": "src/click/termui.py",
+   "line": 348,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.getchar",
+   "file": "src/click/termui.py",
+   "line": 957,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.pause",
+   "file": "src/click/termui.py",
+   "line": 993,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.progressbar",
+   "file": "src/click/termui.py",
+   "line": 403,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.prompt",
+   "file": "src/click/termui.py",
+   "line": 139,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.secho",
+   "file": "src/click/termui.py",
+   "line": 780,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.style",
+   "file": "src/click/termui.py",
+   "line": 641,
+   "test_files": 8,
+   "result": "noticed"
+  },
+  {
+   "id": "click.termui.unstyle",
+   "file": "src/click/termui.py",
+   "line": 768,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.BytesIOCopy.__init__",
+   "file": "src/click/testing.py",
+   "line": 125,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.BytesIOCopy.flush",
+   "file": "src/click/testing.py",
+   "line": 129,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.BytesIOCopy.write",
+   "file": "src/click/testing.py",
+   "line": 133,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.CliRunner.get_default_prog_name",
+   "file": "src/click/testing.py",
+   "line": 381,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.CliRunner.invoke",
+   "file": "src/click/testing.py",
+   "line": 595,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.CliRunner.isolated_filesystem",
+   "file": "src/click/testing.py",
+   "line": 741,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.CliRunner.isolation",
+   "file": "src/click/testing.py",
+   "line": 398,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.CliRunner.make_env",
+   "file": "src/click/testing.py",
+   "line": 388,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.EchoingStdin.__getattr__",
+   "file": "src/click/testing.py",
+   "line": 42,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.EchoingStdin.__init__",
+   "file": "src/click/testing.py",
+   "line": 37,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.EchoingStdin._echo",
+   "file": "src/click/testing.py",
+   "line": 45,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.EchoingStdin.read",
+   "file": "src/click/testing.py",
+   "line": 51,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.EchoingStdin.read1",
+   "file": "src/click/testing.py",
+   "line": 54,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.Result.__init__",
+   "file": "src/click/testing.py",
+   "line": 262,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.Result.output",
+   "file": "src/click/testing.py",
+   "line": 283,
+   "test_files": 16,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.Result.stderr",
+   "file": "src/click/testing.py",
+   "line": 302,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.Result.stdout",
+   "file": "src/click/testing.py",
+   "line": 295,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.StreamMixer.__init__",
+   "file": "src/click/testing.py",
+   "line": 150,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._NamedTextIOWrapper.__init__",
+   "file": "src/click/testing.py",
+   "line": 172,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._NamedTextIOWrapper.close",
+   "file": "src/click/testing.py",
+   "line": 184,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._NamedTextIOWrapper.fileno",
+   "file": "src/click/testing.py",
+   "line": 192,
+   "test_files": 18,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._NamedTextIOWrapper.mode",
+   "file": "src/click/testing.py",
+   "line": 207,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._NamedTextIOWrapper.name",
+   "file": "src/click/testing.py",
+   "line": 203,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing._pause_echo",
+   "file": "src/click/testing.py",
+   "line": 71,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.testing.make_input_stream",
+   "file": "src/click/testing.py",
+   "line": 211,
+   "test_files": 20,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.__init__",
+   "file": "src/click/types.py",
+   "line": 375,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.__repr__",
+   "file": "src/click/types.py",
+   "line": 492,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice._normalized_mapping",
+   "file": "src/click/types.py",
+   "line": 388,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.convert",
+   "file": "src/click/types.py",
+   "line": 454,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.get_invalid_choice_message",
+   "file": "src/click/types.py",
+   "line": 478,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.get_metavar",
+   "file": "src/click/types.py",
+   "line": 426,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.get_missing_message",
+   "file": "src/click/types.py",
+   "line": 444,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.normalize_choice",
+   "file": "src/click/types.py",
+   "line": 406,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.shell_complete",
+   "file": "src/click/types.py",
+   "line": 495,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Choice.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 381,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.DateTime.__init__",
+   "file": "src/click/types.py",
+   "line": 547,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.DateTime._try_to_convert_date",
+   "file": "src/click/types.py",
+   "line": 560,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.DateTime.convert",
+   "file": "src/click/types.py",
+   "line": 566,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.DateTime.get_metavar",
+   "file": "src/click/types.py",
+   "line": 557,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.DateTime.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 554,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.File.__init__",
+   "file": "src/click/types.py",
+   "line": 954,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.File.convert",
+   "file": "src/click/types.py",
+   "line": 984,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.File.resolve_lazy_flag",
+   "file": "src/click/types.py",
+   "line": 975,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.File.shell_complete",
+   "file": "src/click/types.py",
+   "line": 1029,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.File.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 968,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.FloatRange.__init__",
+   "file": "src/click/types.py",
+   "line": 794,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.FloatRange._clamp",
+   "file": "src/click/types.py",
+   "line": 809,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.FuncParamType.__init__",
+   "file": "src/click/types.py",
+   "line": 268,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.FuncParamType.convert",
+   "file": "src/click/types.py",
+   "line": 275,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.FuncParamType.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 272,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.IntRange._clamp",
+   "file": "src/click/types.py",
+   "line": 761,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.fail",
+   "file": "src/click/types.py",
+   "line": 215,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.get_metavar",
+   "file": "src/click/types.py",
+   "line": 169,
+   "test_files": 8,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.get_missing_message",
+   "file": "src/click/types.py",
+   "line": 172,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.shell_complete",
+   "file": "src/click/types.py",
+   "line": 224,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.split_envvar_value",
+   "file": "src/click/types.py",
+   "line": 205,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.ParamType.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 122,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Path.__init__",
+   "file": "src/click/types.py",
+   "line": 1107,
+   "test_files": 9,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Path.coerce_path_result",
+   "file": "src/click/types.py",
+   "line": 1147,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Path.convert",
+   "file": "src/click/types.py",
+   "line": 1161,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Path.shell_complete",
+   "file": "src/click/types.py",
+   "line": 1235,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Path.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 1136,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.StringParamType.convert",
+   "file": "src/click/types.py",
+   "line": 307,
+   "test_files": 14,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Tuple.__init__",
+   "file": "src/click/types.py",
+   "line": 1272,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Tuple.arity",
+   "file": "src/click/types.py",
+   "line": 1286,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Tuple.convert",
+   "file": "src/click/types.py",
+   "line": 1289,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Tuple.name",
+   "file": "src/click/types.py",
+   "line": 1282,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.Tuple.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 1275,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.UUIDParameterType.convert",
+   "file": "src/click/types.py",
+   "line": 891,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types.UnprocessedParamType.convert",
+   "file": "src/click/types.py",
+   "line": 295,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._NumberParamTypeBase.convert",
+   "file": "src/click/types.py",
+   "line": 598,
+   "test_files": 13,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._NumberRangeBase.__init__",
+   "file": "src/click/types.py",
+   "line": 642,
+   "test_files": 8,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._NumberRangeBase._describe_range",
+   "file": "src/click/types.py",
+   "line": 717,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._NumberRangeBase.convert",
+   "file": "src/click/types.py",
+   "line": 666,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._NumberRangeBase.to_info_dict",
+   "file": "src/click/types.py",
+   "line": 656,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.types._is_file_like",
+   "file": "src/click/types.py",
+   "line": 1046,
+   "test_files": 7,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._KeepOpenFile.__enter__",
+   "file": "src/click/utils.py",
+   "line": 222,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._KeepOpenFile.__exit__",
+   "file": "src/click/utils.py",
+   "line": 225,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._KeepOpenFile.__getattr__",
+   "file": "src/click/utils.py",
+   "line": 219,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._KeepOpenFile.__init__",
+   "file": "src/click/utils.py",
+   "line": 216,
+   "test_files": 2,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._KeepOpenFile.__iter__",
+   "file": "src/click/utils.py",
+   "line": 236,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.__enter__",
+   "file": "src/click/utils.py",
+   "line": 183,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.__exit__",
+   "file": "src/click/utils.py",
+   "line": 186,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.__getattr__",
+   "file": "src/click/utils.py",
+   "line": 145,
+   "test_files": 3,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.__init__",
+   "file": "src/click/utils.py",
+   "line": 120,
+   "test_files": 5,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.__iter__",
+   "file": "src/click/utils.py",
+   "line": 194,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.close",
+   "file": "src/click/utils.py",
+   "line": 171,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.close_intelligently",
+   "file": "src/click/utils.py",
+   "line": 176,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._LazyFile.open",
+   "file": "src/click/utils.py",
+   "line": 153,
+   "test_files": 4,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._detect_program_name",
+   "file": "src/click/utils.py",
+   "line": 550,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._expand_args",
+   "file": "src/click/utils.py",
+   "line": 605,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._get_binary_stream",
+   "file": "src/click/utils.py",
+   "line": 337,
+   "test_files": 1,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._make_default_short_help",
+   "file": "src/click/utils.py",
+   "line": 62,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils._safecall",
+   "file": "src/click/utils.py",
+   "line": 36,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils.echo",
+   "file": "src/click/utils.py",
+   "line": 240,
+   "test_files": 19,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils.format_filename",
+   "file": "src/click/utils.py",
+   "line": 430,
+   "test_files": 6,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils.make_str",
+   "file": "src/click/utils.py",
+   "line": 52,
+   "test_files": 11,
+   "result": "noticed"
+  },
+  {
+   "id": "click.utils.open_file",
+   "file": "src/click/utils.py",
+   "line": 381,
+   "test_files": 1,
+   "result": "noticed"
+  }
+ ]
+}
