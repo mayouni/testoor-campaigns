@@ -14,7 +14,7 @@ repository, and this page then names the version that carries it.
 - **Breaking 375 functions on purpose took 7 minutes**, because each change runs only the test files that reach the
   function, which Testoor's record of the run names.
 
-**What Testoor does next**
+**What Testoor does next** (lesson 6 comes from choosing the second library)
 
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
@@ -23,6 +23,7 @@ repository, and this page then names the version that carries it.
 | 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | Print the first line of the error under the claim. |
 | 4 | Click's tests read click's installed version, which a source folder does not have. | Say in the plug-in's guide how to run the tests of a library from its source folder. |
 | 5 | `tools/planted.py` stops at its time limit and starts again from the first function. | Let it continue from its last record. |
+| 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | Accept a single file after `--src`. |
 
 **What the method learned**
 
