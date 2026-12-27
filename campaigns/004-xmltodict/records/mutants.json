@@ -1,0 +1,169 @@
+{
+ "testoor": "mutants",
+ "kind": "python",
+ "by": "pytest-testoor 0.5.0",
+ "of": "0bfb1061603507e4",
+ "rule": "each function that a tour ran stops with an error at its first statement, one at a time",
+ "functions": 22,
+ "tried": 22,
+ "survived": 0,
+ "unreached": 0,
+ "unjudged": 0,
+ "killed": 22,
+ "mutants": [
+  {
+   "id": "xmltodict._DictSAXHandler.__init__",
+   "file": "xmltodict.py",
+   "line": 21,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler._attrs_to_dict",
+   "file": "xmltodict.py",
+   "line": 75,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler._build_name",
+   "file": "xmltodict.py",
+   "line": 59,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler._should_force_cdata",
+   "file": "xmltodict.py",
+   "line": 214,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler._should_force_list",
+   "file": "xmltodict.py",
+   "line": 204,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.characters",
+   "file": "xmltodict.py",
+   "line": 163,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.comments",
+   "file": "xmltodict.py",
+   "line": 173,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.endElement",
+   "file": "xmltodict.py",
+   "line": 111,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.push_data",
+   "file": "xmltodict.py",
+   "line": 183,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.startElement",
+   "file": "xmltodict.py",
+   "line": 83,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._DictSAXHandler.startNamespaceDecl",
+   "file": "xmltodict.py",
+   "line": 80,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._XMLGenerator.characters",
+   "file": "xmltodict.py",
+   "line": 618,
+   "tours": 1,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._XMLGenerator.comment",
+   "file": "xmltodict.py",
+   "line": 625,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._convert_value_to_string",
+   "file": "xmltodict.py",
+   "line": 399,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._emit",
+   "file": "xmltodict.py",
+   "line": 497,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._enter_namespace_scope",
+   "file": "xmltodict.py",
+   "line": 477,
+   "tours": 1,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._process_namespace",
+   "file": "xmltodict.py",
+   "line": 462,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._validate_comment",
+   "file": "xmltodict.py",
+   "line": 447,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._validate_name",
+   "file": "xmltodict.py",
+   "line": 413,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict._validate_text",
+   "file": "xmltodict.py",
+   "line": 436,
+   "tours": 2,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict.parse",
+   "file": "xmltodict.py",
+   "line": 225,
+   "tours": 3,
+   "state": "killed"
+  },
+  {
+   "id": "xmltodict.unparse",
+   "file": "xmltodict.py",
+   "line": 631,
+   "tours": 2,
+   "state": "killed"
+  }
+ ]
+}

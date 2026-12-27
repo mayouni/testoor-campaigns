@@ -87,3 +87,27 @@ repository, and this page then names the version that carries it.
 - **A test that runs a function does not try its combinations.** The defect needed three things at once: a line break, two
   indents of different widths, and a full line. Random options met them 641 times in 300,000.
 - **Check a cause by changing it.** One line changed in a private copy made the rule hold, and turned a guess into a cause.
+
+## Campaign 004: xmltodict (27 December 2026, Testoor 3.7.2 with pytest-testoor 0.5.0)
+
+**What worked**
+
+- **Testoor's own commands did the whole study**: the run, the list of untested functions, each function broken on purpose, and
+  the rules. The first three campaigns each needed a tool made for them.
+- **34 rules were checked in 67 seconds**, 29 of them on 584,000 documents in all.
+- **The simplest document was a real help.** Each false rule ended on a document of one or two elements, which said at once
+  whether the library or the rule was wrong. Four times it was the rule.
+
+**What Testoor does next**
+
+| | What the campaign showed | What Testoor will do |
+|---|---|---|
+| 14 | A control character in a test's text goes as it is into the JSON record, and other programs cannot read the record. | Write it as JSON asks, `\u0001`. |
+| 15 | A `;` cannot be one of a rule's letters or options, since it separates the values. | Give it a written form. |
+| 16 | A tree, here a document, is made from a list of steps, and each campaign that needs one writes that again. | Show it in the guide, as a recipe. |
+
+**What the method learned**
+
+- **A campaign that finds nothing new is a result.** It says how well a library is made, and here it showed a defect of the tool.
+- **Work the answer out apart.** The rules compare the library with what the steps say, and never with the library itself.
+  A library compared with itself agrees with its own mistakes.

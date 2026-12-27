@@ -1,0 +1,20 @@
+KEPT        rules/test_hold.py  1 stops: 29 kept  (80.17 s)
+DIVERGED    rules/test_known.py  1 stops: 0 kept, 5 diverged  seed 3104  (1.24 s)
+    diverged  test_known  (0.21 s)
+        diverged  property test_paths_name_the_ancestors
+        diverged  property test_a_name_is_right_or_refused
+        diverged  property test_a_changed_value_in_streaming
+        diverged  property test_a_path_that_is_kept
+        diverged  property test_a_postprocessor_that_gives_a_list
+    counterexample  test_paths_name_the_ancestors  {"steps":["comment"],"words":[""],"keep":"no","cdata":"no","lists":"no","comments":"yes"}  (seed 5, 4 shrinks)
+    counterexample  test_a_name_is_right_or_refused  {"n":"1","at":"element"}  (seed 5, 0 shrinks)
+    counterexample  test_a_changed_value_in_streaming  {"steps":["text"],"words":["x"],"keep":"no","cdata":"no","lists":"no","comments":"no","depth":1}  (seed 5, 3 shrinks)
+    counterexample  test_a_path_that_is_kept  {"steps":[],"words":[""],"keep":"no","cdata":"no","lists":"no","comments":"no","depth":1}  (seed 5, 0 shrinks)
+    counterexample  test_a_postprocessor_that_gives_a_list  {"steps":["b","end","b"],"words":[""],"keep":"no","cdata":"no","lists":"no","comments":"no","value":"list"}  (seed 5, 7 shrinks)
+owned 2 tours, run 2 (two figures, never summed)
+  claims: 29 kept, 5 diverged, 0 unreached, 0 unjudged
+  graph: 23 owned, 0 mentioned, 22 reached (three figures, never summed)
+  tours: 2 finished, 0 finished-timed, 0 not-started, 0 broke, 0 hung, 0 unreadable
+  wall: 81.41 s, by pytest-testoor
+  skipped by name: 0
+exit 1

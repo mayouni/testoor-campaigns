@@ -1,0 +1,15 @@
+{
+ "library": "xmltodict",
+ "version": "1.1.1",
+ "day": "27 December 2026",
+ "testoor": "3.7.2",
+ "tours": 3,
+ "claims_kept": 329,
+ "functions": 23,
+ "run_by_no_test": 1,
+ "broken_on_purpose": 22,
+ "noticed": 22,
+ "rules_held": 29,
+ "documents": 584000,
+ "lessons": 3
+}

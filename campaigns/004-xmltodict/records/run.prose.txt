@@ -1,0 +1,11 @@
+KEPT        tests/test_comment_short_empty_elements.py  1 stops: 28 kept  (0.61 s)
+KEPT        tests/test_dicttoxml.py  1 stops: 181 kept  (0.76 s)
+KEPT        tests/test_xmltodict.py  1 stops: 120 kept  (2.70 s)
+owned 3 tours, run 3 (two figures, never summed)
+  claims: 329 kept, 0 diverged, 0 unreached, 0 unjudged
+  graph: 23 owned, 0 mentioned, 22 reached (three figures, never summed)
+  ladder: 22 exemplified, 0 observed, 1 named, of 23 owned
+  tours: 3 finished, 0 finished-timed, 0 not-started, 0 broke, 0 hung, 0 unreadable
+  wall: 4.07 s, by pytest-testoor
+  skipped by name: 0
+exit 0
