@@ -13,7 +13,7 @@ step to its last.
 
 ## The result in four lines
 
-- **The library keeps its promises.** 29 rules written from its guide hold on 584,000 small documents.
+- **29 rules of 34 hold.** Written from the library's guide, they hold on 584,000 small documents.
 - **Five defects found again.** Five more rules are false, and each has a pull request waiting in xmltodict's repository.
 - **A defect found in Testoor.** One of the rules uses control characters, and Testoor wrote them as they are in its record,
   which is then no JSON that another program can read.

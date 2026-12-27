@@ -13,7 +13,7 @@ found, what the library's maintainers know or answered, and what Testoor learned
 | [001](campaigns/001-click-8.5.1/README.md) | click | 8.5.1 | Python | one defect found, one found again |
 | [002](campaigns/002-boltons/README.md) | boltons | commit d31d821 | Python | one defect found, three found again |
 | [003](campaigns/003-textwrap/README.md) | textwrap | commit 07fdbbb | Rust | one defect found, four found again |
-| [004](campaigns/004-xmltodict/README.md) | xmltodict | 1.1.1 | Python | its promises hold; five defects found again, and one found in Testoor |
+| [004](campaigns/004-xmltodict/README.md) | xmltodict | 1.1.1 | Python | 29 rules of 34 hold; five defects found again, and one found in Testoor |
 
 ## How a campaign is run
 
