@@ -76,7 +76,7 @@ repository, and this page then names the version that carries it.
 
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
-| 11 | Breaking each function of a Rust program needed a private copy of cargo-testoor, with one more line in the mark. | Give `cargo testoor mutate`, on that line. |
+| 11 | Breaking each function of a Rust program needed a private copy of cargo-testoor, with one more line in the mark. | **Done** in cargo-testoor 0.2.0 (27 December 2026): `cargo testoor mutate`. |
 | 12 | cargo runs 61 examples of the documentation, and the tours leave them out. | Say so in the manifest's output, with their number. |
 | 13 | The rules and the random inputs were a program of 100 lines, outside Testoor's record: lesson 8 again, now in Rust. | Let a test in any language print a rule with its inputs, its seed and its smallest failing input. |
 
