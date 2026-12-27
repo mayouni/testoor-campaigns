@@ -49,7 +49,7 @@ repository, and this page then names the version that carries it.
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
 | 7 | The tours for the documentation's examples were added to the manifest by hand, one for each module. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `manifest --doctest-modules`. |
-| 8 | The comparisons with a model were plain programs, outside Testoor's record. Testoor records a claim checked over many inputs for a program in Haro. | Let a Python test print the same record, so that such a comparison is a claim with its inputs and its seed. |
+| 8 | The comparisons with a model were plain programs, outside Testoor's record. Testoor records a claim checked over many inputs for a program in Haro. | **Done** in pytest-testoor 0.5.0 (27 December 2026): `testoor_inputs.for_all`, one claim with its inputs and its seed. |
 | 9 | Two functions were reported as unnoticed for reasons of the system: a second form of the function for another system, and a destructor. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate` gives an error to every form of the function, and gives the reason when it cannot judge. |
 | 10 | A function with one form for each system is one dot in the graph. | Keep one dot for each form, and say which one this system uses. |
 
@@ -78,7 +78,7 @@ repository, and this page then names the version that carries it.
 |---|---|---|
 | 11 | Breaking each function of a Rust program needed a private copy of cargo-testoor, with one more line in the mark. | **Done** in cargo-testoor 0.2.0 (27 December 2026): `cargo testoor mutate`. |
 | 12 | cargo runs 61 examples of the documentation, and the tours leave them out. | Say so in the manifest's output, with their number. |
-| 13 | The rules and the random inputs were a program of 100 lines, outside Testoor's record: lesson 8 again, now in Rust. | Let a test in any language print a rule with its inputs, its seed and its smallest failing input. |
+| 13 | The rules and the random inputs were a program of 100 lines, outside Testoor's record: lesson 8 again, now in Rust. | **Done** (27 December 2026): the crate `testoor-inputs`, and `for_all` in Python, with the inputs of Testoor's core. |
 
 **What the method learned**
 
