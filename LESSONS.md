@@ -19,9 +19,9 @@ repository, and this page then names the version that carries it.
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
 | 1 | Breaking each function on purpose is a tool of this repository, `tools/planted.py`. Testoor has it for programs in Haro. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `python -m pytest_testoor mutate`. |
-| 2 | The list of functions that no test runs mixed three kinds: code for another system, code of tests skipped here, and code with no test anywhere. Only the third matters. | Say, for each such function, whether a skipped test or a test for another system names it. |
-| 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | Print the first line of the error under the claim. |
-| 4 | Click's tests read click's installed version, which a source folder does not have. | Say in the plug-in's guide how to run the tests of a library from its source folder. |
+| 2 | The list of functions that no test runs mixed three kinds: code for another system, code of tests skipped here, and code with no test anywhere. Only the third matters. | **Done** in pytest-testoor 0.6.0 (27 December 2026): `python -m pytest_testoor untested` sorts them by the reason, and names first the classes that no test runs. |
+| 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | **Done** in pytest-testoor 0.6.0 (27 December 2026): the claim ends with the line and the error. |
+| 4 | Click's tests read click's installed version, which a source folder does not have. | **Done** in pytest-testoor 0.6.0 (27 December 2026): the guide has the section, tried on click in a new environment. |
 | 5 | `tools/planted.py` stopped at its time limit and started again from the first function. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate --out` goes on from its last record. |
 | 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | Accept a single file after `--src`. |
 
