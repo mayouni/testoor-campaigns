@@ -96,7 +96,7 @@ repository, and this page then names the version that carries it.
   the rules. The first three campaigns each needed a tool made for them.
 - **34 rules were checked in 67 seconds**, 29 of them on 584,000 documents in all.
 - **The simplest document was a real help.** Each false rule ended on a document of one or two elements, which said at once
-  whether the library or the rule was wrong. Four times it was the rule.
+  whether the library or the rule was wrong. Several times it was the rule.
 
 **What Testoor does next**
 
@@ -108,6 +108,7 @@ repository, and this page then names the version that carries it.
 
 **What the method learned**
 
+- **Read the open pull requests after writing the rules.** Read before, they guide the rules, and a defect found again proves less.
 - **A campaign that finds nothing new is a result.** It says how well a library is made, and here it showed a defect of the tool.
 - **Work the answer out apart.** The rules compare the library with what the steps say, and never with the library itself.
   A library compared with itself agrees with its own mistakes.

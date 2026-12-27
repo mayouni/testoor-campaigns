@@ -1,7 +1,7 @@
 # Campaign 004: xmltodict
 
 **xmltodict** is a Python library that turns an XML document into a dictionary, and a dictionary back into XML. It is one
-file of 717 lines, used by thousands of programs. This is the first campaign made with Testoor's own commands from its first
+file of 717 lines, with about 5,800 stars on GitHub. This is the first campaign made with Testoor's own commands from its first
 step to its last.
 
 | | |
@@ -57,7 +57,9 @@ python -m pytest rules/test_known.py         5 failed
 
 ## Five defects found again
 
-Each rule was written before the search, and each defect has a pull request waiting:
+The titles of the open pull requests were read at the start of this study, to know the library, and the last rules were aimed
+at callbacks, where many of them are. So these five say that the rules can find such defects; they were no discovery. Each has a
+pull request waiting:
 
 | The rule that is false | The simplest document found | xmltodict's pull request |
 |---|---|---|
