@@ -18,11 +18,11 @@ repository, and this page then names the version that carries it.
 
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
-| 1 | Breaking each function on purpose is a tool of this repository, `tools/planted.py`. Testoor has it for programs in Haro. | Give the same command for a Python program, from the record of a run. |
+| 1 | Breaking each function on purpose is a tool of this repository, `tools/planted.py`. Testoor has it for programs in Haro. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `python -m pytest_testoor mutate`. |
 | 2 | The list of functions that no test runs mixed three kinds: code for another system, code of tests skipped here, and code with no test anywhere. Only the third matters. | Say, for each such function, whether a skipped test or a test for another system names it. |
 | 3 | A test file that could not be read gave one line, "the file can be collected", with no cause. The cause was one line of Python's error. | Print the first line of the error under the claim. |
 | 4 | Click's tests read click's installed version, which a source folder does not have. | Say in the plug-in's guide how to run the tests of a library from its source folder. |
-| 5 | `tools/planted.py` stopped at its time limit and started again from the first function. | Done in this repository: it continues from its last record. |
+| 5 | `tools/planted.py` stopped at its time limit and started again from the first function. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate --out` goes on from its last record. |
 | 6 | For a library of one file, `xmltodict.py`, the option `--src xmltodict.py` recorded none of its functions; without the option, all were recorded. | Accept a single file after `--src`. |
 
 **What the method learned**
@@ -48,9 +48,9 @@ repository, and this page then names the version that carries it.
 
 | | What the campaign showed | What Testoor will do |
 |---|---|---|
-| 7 | The tours for the documentation's examples were added to the manifest by hand, one for each module. | Give `manifest` an option that adds them. |
+| 7 | The tours for the documentation's examples were added to the manifest by hand, one for each module. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `manifest --doctest-modules`. |
 | 8 | The comparisons with a model were plain programs, outside Testoor's record. Testoor records a claim checked over many inputs for a program in Haro. | Let a Python test print the same record, so that such a comparison is a claim with its inputs and its seed. |
-| 9 | Two functions were reported as unnoticed for reasons of the system: a second form of the function for another system, and a destructor. | Set them apart in `planted.py`, with the reason. |
+| 9 | Two functions were reported as unnoticed for reasons of the system: a second form of the function for another system, and a destructor. | **Done** in pytest-testoor 0.4.0 (27 December 2026): `mutate` gives an error to every form of the function, and gives the reason when it cannot judge. |
 | 10 | A function with one form for each system is one dot in the graph. | Keep one dot for each form, and say which one this system uses. |
 
 **What the method learned**

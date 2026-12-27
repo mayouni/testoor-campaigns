@@ -25,7 +25,8 @@ not look. An AI agent does the study, Testoor judges every run, and a person con
 3. **List the functions that no test runs.** Testoor draws the program as a graph, with one dot for each function, and
    records the functions that each test file ran.
 4. **Break each tested function on purpose**, one at a time, and run the tests that reach it. A function whose tests
-   still pass is run by the tests and checked by none of them (`tools/planted.py`).
+   still pass is run by the tests and checked by none of them. For Python, Testoor does it with
+   `python -m pytest_testoor mutate`; campaigns 001 and 002 used its first form, `tools/planted.py`.
 5. **Study those places against the library's own documentation.** For each one the agent writes a short program that
    shows what the library does, and compares it with what the documentation says. Where a class has a simpler
    equivalent, a program compares the two over many short random series of steps.
